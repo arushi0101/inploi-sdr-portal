@@ -392,3 +392,20 @@ _SDR routing_
 ```
 The #inbound-visits post keeps its own format (above). The Friday weekly report adds the same sections for the week
 (disqualified this week with reasons, team feedback, UTMs new this week and not in the tracker) after the form tables.
+
+## G. Data-fix DM follow-ups (every hourly run; Arushi, 30 Nov 2026: "keep checking DMs and based on their response make the changes")
+On 30 Nov we DMed the SDRs about approved data fixes that couldn't be applied automatically (sheet "SDR data fixes", tab Data fixes):
+- James: DM D0C3HPMJK38, message ts 1796031537.871789 (15 calls)
+- Matthew: DM D0CE0F5AQKH, message ts 1796031538.226289 (10 calls)
+- Evan: DM D0C4JBYJHED, message ts 1796031538.646879 (2 meetings: 524693620960, 524679518453)
+Call IDs and rows: scratchpad fixes_applied.json / docs/inbound-visits-log.md (30 Nov entries).
+
+Every hourly run: read each DM (and its thread) for new replies after the ts above. For each reply:
+1. First re-read the record in HubSpot. If they already fixed it themselves, just note it.
+2. Otherwise make exactly the change they said, adding only (never overwrite):
+   - "it was <person> at <company>": find the contact (by name + company/domain); if missing and they gave enough (name + company), create the contact (owner = that SDR) linked to the company; associate the call with the contact and the company.
+   - meeting type / outcome: set hs_activity_type / hs_meeting_outcome to the value they gave; link the client company if named.
+   - "not a real prospect / spam / ignore": leave the call unlinked and note it.
+3. If a reply is unclear, don't guess: ask one short, polite follow-up question in the same DM (08:00–19:00 UK weekdays only).
+4. Reply once in the DM with a short thank-you and what was changed (record links), then log IDs in docs/inbound-visits-log.md.
+Stop checking a DM once all its items are done or answered; mark it "closed" in the log.
