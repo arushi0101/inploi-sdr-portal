@@ -287,3 +287,4 @@
 - 2026-11-30 05:07 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced.
 - 2026-11-30 06:07 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced.
 - 2026-11-30 07:07 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced. Held items (IET + Havering checked replies, teamintrolab form for Matthew) go out at 09:00.
+- 2026-11-30 08:08 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced. Held items still due at 09:00.
