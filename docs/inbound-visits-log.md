@@ -288,3 +288,7 @@
 - 2026-11-30 06:07 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced.
 - 2026-11-30 07:07 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced. Held items (IET + Havering checked replies, teamintrolab form for Matthew) go out at 09:00.
 - 2026-11-30 08:08 hourly: no new alerts, #inbound-leads messages, forms or deals. Leadfeeder synced. Held items still due at 09:00.
+- 2026-11-30 09:07 hourly (held items, re-checked first):
+  - A: posted "checked" replies: Havering 3/10 (C0BLTRVSEKA thread 1795816893.329319, reply ts 1796030204.499269) and IET 1/10 (thread 1795987951.704329, reply ts 1796030204.891399). First send attempts were lost in a worker restart; verified neither had posted before re-sending.
+  - B/E: teamintrolab.com 940566633695: re-check found Matthew already replied in the Breeze thread on Sat 28 Nov (1795854600.406259: emailed to qualify, couldn't find anything on the company) and the contact is No Two-Way Contact. So NO routing post (he is on it). Filled empty Company owner 32364701 + SDR Owner Matthew on company 474807399622; company note 553923657962. Logged as team input from Matthew. Still open: awaiting his qualify/DQ outcome.
+  - No new alerts, forms or deals.
