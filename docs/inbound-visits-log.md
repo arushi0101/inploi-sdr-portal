@@ -307,4 +307,4 @@
   - 1b UTM register: 8 UTMs, 1 new (chatgpt.com / ai-assistant, first seen 29 Nov via Leadfeeder visits); 8 not in tracker (Campaigns tab still only the example row). api/_utms.json + docs/utm-register.md refreshed.
   - 1 #inbound-visits: quiet day, 0 alerts today; noted the 2 weekend alerts checked at 09:00 (Havering 3/10, IET 1/10). Posted C0BLTRVSEKA ts 1796060388.509609. No 6/10+ companies to route.
   - 2 Forms today: none. Round-up posted C05CYATGALC ts 1796060388.891639: teamintrolab 940566633695 with Matthew (emailed Sat); team inputs = James + Matthew data-fix DM replies; still open: max-qa 940136727744 (Nikita, no reply yet).
-  - 0 Events sheet sync: running via helper (results logged below).
+  - 0 Events sheet sync (helper, read-only): 12 events, 924 rows, contacts matched 352, companies matched 605 (575 by fresh name match + 29 IDs carried from the 27 Nov match); data identical to 27 Nov, only syncedAt changed. icp_updates.json: 0 fillable, 0 conflicts; no HubSpot changes.
