@@ -303,3 +303,8 @@
 - 2026-11-30 15:08 hourly: no new alerts, #inbound-leads messages, forms, deals or upcoming meetings. G: Evan still no reply. Leadfeeder synced.
 - 2026-11-30 16:07 hourly: no new alerts, #inbound-leads messages, forms or deals. D: new meeting Gleeds demo 554222951623 (Felix, 22 Dec); company 8776084937 already Open Opportunity with a deal, no nudge. G: Evan still no reply. Leadfeeder +3 (1925).
 - 2026-11-30 17:07 hourly: no new alerts, #inbound-leads messages, forms, deals or upcoming meetings. G: Evan still no reply. Leadfeeder synced (no new visits, 1925).
+- 2026-11-30 17:40 EOD (Mon):
+  - 1b UTM register: 8 UTMs, 1 new (chatgpt.com / ai-assistant, first seen 29 Nov via Leadfeeder visits); 8 not in tracker (Campaigns tab still only the example row). api/_utms.json + docs/utm-register.md refreshed.
+  - 1 #inbound-visits: quiet day, 0 alerts today; noted the 2 weekend alerts checked at 09:00 (Havering 3/10, IET 1/10). Posted C0BLTRVSEKA ts 1796060388.509609. No 6/10+ companies to route.
+  - 2 Forms today: none. Round-up posted C05CYATGALC ts 1796060388.891639: teamintrolab 940566633695 with Matthew (emailed Sat); team inputs = James + Matthew data-fix DM replies; still open: max-qa 940136727744 (Nikita, no reply yet).
+  - 0 Events sheet sync: running via helper (results logged below).

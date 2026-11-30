@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-11-27T17:39:57Z",
+ "updatedAt": "2026-11-30T17:39:22Z",
  "utms": {
+  "chatgpt.com / ai-assistant / (no campaign)": {
+   "firstSeen": "2026-11-29",
+   "formIds": [],
+   "inTracker": false,
+   "lastSeen": "2026-11-30",
+   "loggedOn": "2026-11-30",
+   "visits": 3
+  },
   "claude.ai / ai-assistant / (no campaign)": {
    "firstSeen": "2026-11-23",
    "formIds": [],
@@ -13,9 +21,9 @@
    "firstSeen": "2026-10-31",
    "formIds": [],
    "inTracker": false,
-   "lastSeen": "2026-10-31",
+   "lastSeen": "2026-11-28",
    "loggedOn": "2026-11-18",
-   "visits": 1
+   "visits": 2
   },
   "hs automation / email / (no campaign)": {
    "firstSeen": "2026-08-26",
