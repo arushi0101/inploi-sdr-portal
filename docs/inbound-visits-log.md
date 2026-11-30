@@ -310,3 +310,4 @@
   - 0 Events sheet sync (helper, read-only): 12 events, 924 rows, contacts matched 352, companies matched 605 (575 by fresh name match + 29 IDs carried from the 27 Nov match); data identical to 27 Nov, only syncedAt changed. icp_updates.json: 0 fillable, 0 conflicts; no HubSpot changes.
 - 2026-11-30 18:06 hourly: no new alerts, #inbound-leads messages (only our EOD round-up, no replies), forms or deals; D outside window. G: Evan still no reply. Leadfeeder synced.
 - 2026-11-30 19:07 hourly (after 19:00 UK, no posts): no new alerts, #inbound-leads messages or replies, forms or deals; D outside window. G: Evan still no reply. Leadfeeder synced.
+- 2026-11-30 20:06 hourly (after hours): no new alerts, #inbound-leads messages or replies, forms or deals. G: Evan still no reply. Leadfeeder synced.
