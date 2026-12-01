@@ -335,3 +335,8 @@
   - A: alert 1796143618.883139 Maki & Ramen (16:46 UTC, Edinburgh, 2 pageviews, direct). Claude in Slack out of credits. AE-conversation rule: open deal 533642515651 (Jason, SDR Evan) + product demo with Jason 2 Dec 13:00 UTC (meeting 537869088981). Posted positive-intent signal for Jason, nothing needed from Evan, no score (reply ts 1796144906.848199). Company 458742929621 already Meeting Booked.
   - D: 2 new meetings. Island Group demo 554725548256 (Felix, 17 Dec): Island Healthcare 472348594364 already Open Opportunity, skip. "inploi x MCC" 554723749055 (Felix, 3 Dec): Manchester City Council 422512018649 Account Status New, no SDR Owner, no deal → DM'd pod SDR Matthew (D0CE0F5AQKH ts 1796144907.215519).
   - No forms, team messages or deals. Nikita (Certitude) and Evan (G) no reply yet. Leadfeeder synced.
+- 2026-12-01 17:40 EOD (Tue):
+  - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only the example row). api/_utms.json refreshed.
+  - 1 #inbound-visits: 1 alert (Maki & Ramen 458742929621, AE-conversation: Jason, demo 2 Dec), 0 new ICP. Posted C0BLTRVSEKA ts 1796146765.045379.
+  - 2 Forms today: only MaxSEO 891926111481 repeat (FORM_FLAGS vendor, excluded). Round-up posted C05CYATGALC ts 1796146765.394729; still open: max-qa 940136727744 (Nikita, gentle nudge, 2nd day).
+  - 0 Events sheet sync: running via helper (results logged below).
