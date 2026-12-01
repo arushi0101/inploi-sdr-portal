@@ -325,3 +325,4 @@
 - 2026-12-01 08:07 hourly: no new alerts, #inbound-leads messages or replies, forms or deals. D starts 09:00. G: Evan still no reply. Leadfeeder synced.
 - 2026-12-01 09:07 hourly: no new alerts, #inbound-leads messages or replies, forms or deals. D: only new upcoming meeting is Haven site refresh 554255945973 (CS-owned, skip). G: Evan still no reply. Leadfeeder synced.
 - 2026-12-01 10:07 hourly: no new alerts, #inbound-leads messages or replies, forms, deals or upcoming meetings. G: Evan still no reply. Leadfeeder synced.
+- 2026-12-01 11:07 hourly: no new alerts, #inbound-leads messages or replies, forms or deals. D: 3 new upcoming meetings, none in scope: Potens careers assistant demo 554435023073 + Oxford Health pilot sign-off 554481237233 (CS-owned), Superdrug 554449221840 (owner 38636883, not an SDR/AE). G: Evan still no reply. Leadfeeder synced.
