@@ -339,4 +339,4 @@
   - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only the example row). api/_utms.json refreshed.
   - 1 #inbound-visits: 1 alert (Maki & Ramen 458742929621, AE-conversation: Jason, demo 2 Dec), 0 new ICP. Posted C0BLTRVSEKA ts 1796146765.045379.
   - 2 Forms today: only MaxSEO 891926111481 repeat (FORM_FLAGS vendor, excluded). Round-up posted C05CYATGALC ts 1796146765.394729; still open: max-qa 940136727744 (Nikita, gentle nudge, 2nd day).
-  - 0 Events sheet sync: running via helper (results logged below).
+  - 0 Events sheet sync (helper, read-only): 12 events, 924 rows, contacts 352, companies 605; data identical to 30 Nov, only syncedAt changed. icp_updates.json: 0 fillable, 0 conflicts; no HubSpot changes.
