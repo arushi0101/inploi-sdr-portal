@@ -314,3 +314,4 @@
 - 2026-11-30 21:06 hourly (after hours): no new alerts, #inbound-leads messages or replies, forms or deals. G: Evan still no reply. Leadfeeder synced.
 - 2026-11-30 22:07 hourly (after hours): no new alerts, #inbound-leads messages or replies, forms or deals. G: Evan still no reply. Leadfeeder synced.
 - 2026-11-30 23:07 hourly (after hours): no new alerts, #inbound-leads messages or replies, forms or deals. G: Evan still no reply. Leadfeeder synced.
+- 2026-12-01 00:06 hourly (Tue, before 08:00 UK, no posts): no new alerts, #inbound-leads messages or replies, forms or deals. G: Evan still no reply. Leadfeeder synced (window now 30 Nov-1 Dec).
