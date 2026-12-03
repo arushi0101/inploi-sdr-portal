@@ -351,3 +351,10 @@
 - 2026-12-02 02:06 hourly: nothing new in A–E; no DM replies. Leadfeeder: 0 visits so far on 2 Dec.
 - 2026-12-02 03:07 hourly: nothing new in A–E; no DM replies. Leadfeeder: 0 visits so far on 2 Dec.
 - 2026-12-02 04:06 hourly: nothing new in A–E; no DM replies. Leadfeeder: 0 visits so far on 2 Dec.
+- 2026-12-03 23:10 catch-up run (session was down ~2 Dec 05:00 – 3 Dec 21:00 UTC; hourly + 2/3 Dec EOD runs missed). Since 2 Dec 04:00 UTC:
+  - A: 1 Dealfront alert, Tameside Council (422537357508, ts 1796300821.181369). Claude in Slack scored it 3/10 (existing customer via The Collaboration / greater.jobs; owner Nikita). No open deal, no meeting in 14 days → "checked" reply HELD until 09:00 UK Fri 4 Dec (after hours).
+  - B: no new form conversions.
+  - C: new deal THE PIG Hotel 551615903952 (Evan booked, #grwth post says "with Felix", meeting 556316167361 on 8 Dec). SDR Owner = Evan (correct). Deal owner still Evan → move to Felix 511871441 PENDING (HubSpot write blocked twice by an unanswered approval prompt during worker restarts; retry next run). Test deal 551042888904 (Arushi's Closed Won test) ignored.
+  - D: Certitude (465303647460) still In Progress, no reply from Nikita — gentle reminder due, held for Fri 09:00 window. Manchester City Council (422512018649) meeting was 3 Dec 09:30, status still New, no reply from Matthew → for Arushi.
+  - E: #inbound-leads only a HubSpot 24h check-in bot post (James, Artur Raczyński) — no team inputs. No DM replies from Nikita/Matthew/James. Evan DM: Arushi is talking with Evan directly (RL Summit import list, event QR page) — Evan's latest question about the site-audit link is for Arushi; not answered on her behalf.
+  - F: Leadfeeder 1–3 Dec synced, +22 visits (1960 total).
