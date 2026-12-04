@@ -389,3 +389,11 @@
   - 15:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
   - 16:06: A–E nothing new. F: Leadfeeder sync +1 visit (Dalia, US, 61 staff, homepage only — not ICP, no alert).
   - 17:06: A, B, D, E nothing new. C: new deal Puregym AI expansion UK & Europe (551864971472, owner Felix, created 16:25 UTC) is an existing-customer expansion from the 3 Dec QBR with no #grwth booking post, so the owner stays Felix and SDR Owner stays empty (like Haven AI Expansion). No change. F: Leadfeeder sync, no new visits.
+- 2026-12-04 17:38 EOD (Fri) — two worker restarts mid-run:
+  - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only the example row). api/_utms.json refreshed.
+  - 1 #inbound-visits: quiet day, 0 alerts (posted 18:07 UTC, C0BLTRVSEKA ts 1796407622.686919). No 6/10+ companies to route.
+  - 2 Forms today: 1 demo request, Willem Jacobus 945620523239 (COY 476970534102; contact owner, company owner and SDR Owner = Evan; linked). Evan emailed 08:32 UTC (email 556397461697), lead status No Two-Way Contact. Round-up posted C05CYATGALC ts 1796407623.022979. Feedback: Nikita (Certitude ownership). Still open: max-qa 940136727744 (Nikita, Lead Status still NEW, no touch since 27 Nov).
+  - 3 Weekly report (Fri): no unassigned external submissions to round-robin (Willem assigned to Evan; MaxSEO flagged spam). Posted report (ts 1796407631.987089) + "This week in summary" reply (ts 1796407636.363339): 0 DQs, 3 team inputs, no new UTMs, 8 not in tracker.
+  - 0 Events sheet sync (helper, read-only): api/_events.json updated (9 rows gained a company link, 7 gained a contact link; no losses). icp_updates.json: 3 fillable, 0 conflicts. Re-checked at ~18:10: all 3 still empty. PENDING HubSpot writes (approval prompt left unanswered, worker restarted): BNY Mellon 476314218737 → NO, Brand Partnership Group 476525492464 → NO. HELD for Arushi: QIH Group 476368366797, where the sheet's reasoning is about "Quantum Corporation" (looks like a different company), so not applied.
+  - Weekly Leadfeeder full refresh (helper, read-only): 16 pages, +3 visits. api/_visits.json updated.
+  - PENDING (approval prompt unanswered): structured company note on COY 476970534102 (owner Evan).
