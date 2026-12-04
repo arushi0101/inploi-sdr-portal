@@ -371,3 +371,4 @@
   - 05:06: nothing new (no alerts, forms, deals, team inputs; Leadfeeder still only the Willem Jacobus visit). Held for 09:00 UK: Willem Jacobus routing post (Evan), Tameside checked reply, Certitude reminder.
   - 06:06: nothing new. Held for 09:00 UK: Willem Jacobus post (Evan), Tameside reply, Certitude reminder.
   - 07:06: nothing new. Held for 09:00 UK: Willem Jacobus post (Evan), Tameside reply, Certitude reminder.
+  - 08:06: nothing new. Prep for Willem Jacobus (945620523239): no emails/meetings/deals in HubSpot (No previous contact); company COY 476970534102 has no owner/SDR Owner/description; 2nd web search on blines.co.za found nothing. Plan at 09:00: set empty company owner + SDR Owner = Evan, leave SDR Insights empty where nothing verifiable, post for Evan flagging unverified ZA company + possible vendor.
