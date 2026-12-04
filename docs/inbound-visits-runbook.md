@@ -198,6 +198,9 @@ End of day: "Here's today's round-up 🌟 … Thanks everyone for jumping on the
 
 
 ## Account Status nudge: meeting booked but status not "Meeting Booked" (Arushi, 10 Nov)
+
+**Before EVERY nudge DM or reminder (Arushi, 4 Dec, after a Certitude DM went to the wrong SDR):** re-read the company's `sdr_owner` property (label SDR Owner, text name, e.g. "James Crawford") AND search #grwth for the "Meeting Booked" post for that company. DM the person they name, not whoever was assumed earlier. Before a reminder, re-check both again: owners change. If they disagree, DM nobody and flag it for Arushi. Note: on companies the field is `sdr_owner`; `sdr_beneficiary_s_` exists only on deals.
+
 HubSpot is **not** changed. The responsible SDR gets a polite DM asking them to update it.
 
 - **Flag a company when both are true:**

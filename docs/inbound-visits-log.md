@@ -372,3 +372,8 @@
   - 06:06: nothing new. Held for 09:00 UK: Willem Jacobus post (Evan), Tameside reply, Certitude reminder.
   - 07:06: nothing new. Held for 09:00 UK: Willem Jacobus post (Evan), Tameside reply, Certitude reminder.
   - 08:06: nothing new. Prep for Willem Jacobus (945620523239): no emails/meetings/deals in HubSpot (No previous contact); company COY 476970534102 has no owner/SDR Owner/description; 2nd web search on blines.co.za found nothing. Plan at 09:00: set empty company owner + SDR Owner = Evan, leave SDR Insights empty where nothing verifiable, post for Evan flagging unverified ZA company + possible vendor.
+  - 09:06–10:08 (posts released):
+    - A: Tameside (422537357508) "checked" reply posted in alert thread 1796300821.181369 (ts 1796375225.948899).
+    - D: Certitude reminder went to Nikita (1796375226.314529). Arushi flagged it → re-checked: SDR Owner is James Crawford and James posted the #grwth Meeting Booked (1 Dec 12:09 UTC). Both Nikita DMs were the wrong recipient. Sent Nikita an apology/ignore note (1796378046.678939) and a first nudge to James (D0C3HPMJK38, 1796378047.109449). Runbook updated: verify sdr_owner + #grwth booker before every nudge/reminder.
+    - D: MCC (422512018649) re-checked — Felix's own meeting (3 Dec, completed), no SDR Owner, pod SDR Matthew was right; stays "for Arushi".
+    - B: Willem Jacobus (945620523239) — set empty company owner + SDR Owner on COY 476970534102 to Evan; routing post in HubSpot form thread (1796378081.919329), flags unverified ZA company / possible vendor, SLA Mon 12:00. Claude-in-Slack screening in same thread also says Unknown/junk.
