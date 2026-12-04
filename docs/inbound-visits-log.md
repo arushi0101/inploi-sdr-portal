@@ -383,3 +383,4 @@
     - B: no new form conversions since 10:07. Willem Jacobus: no reply from Evan yet (SLA Mon 12:00).
     - A: #inbound-visits + #inbound-leads quiet. SDR DMs (Nikita, Matthew, Evan, James): no new replies.
     - F: Leadfeeder today: Tba Group Holdings (LF 66949422, 122 staff, London) 08:58 UTC, hospitality page → /contact, no form submit (low intent 3.5). Noted for the EOD round-up; no alert. Southern Health NHS ISP range: privacy page only, ignored.
+  - 12:06: A–E nothing new (channels quiet, no form conversions, no new meetings, no DM replies). F: Leadfeeder sync +5 visits (14 on 3–4 Dec).
