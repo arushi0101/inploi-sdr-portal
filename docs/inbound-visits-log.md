@@ -397,3 +397,4 @@
   - 0 Events sheet sync (helper, read-only): api/_events.json updated (9 rows gained a company link, 7 gained a contact link; no losses). icp_updates.json: 3 fillable, 0 conflicts. Re-checked at ~18:10: all 3 still empty. PENDING HubSpot writes (approval prompt left unanswered, worker restarted): BNY Mellon 476314218737 → NO, Brand Partnership Group 476525492464 → NO. HELD for Arushi: QIH Group 476368366797, where the sheet's reasoning is about "Quantum Corporation" (looks like a different company), so not applied.
   - Weekly Leadfeeder full refresh (helper, read-only): 16 pages, +3 visits. api/_visits.json updated.
   - PENDING (approval prompt unanswered): structured company note on COY 476970534102 (owner Evan).
+- 20:06 UTC (after hours, no posts): A/B/E quiet, no new forms, no DM replies. C: new deal ADI Global Distribution 551930432710, deal owner Nikita → Felix (meeting owner); SDR credit stays Nikita. F: Leadfeeder sync +2 visits (1971 total).
