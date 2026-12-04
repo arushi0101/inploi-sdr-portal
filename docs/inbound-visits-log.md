@@ -387,3 +387,4 @@
   - 13:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
   - 14:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
   - 15:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
+  - 16:06: A–E nothing new. F: Leadfeeder sync +1 visit (Dalia, US, 61 staff, homepage only — not ICP, no alert).
