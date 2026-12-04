@@ -364,3 +364,4 @@
   - C: no new deals. THE PIG Hotel (551615903952) still owner Evan (29569626) → should be Felix (511871441); the HubSpot write hung on an approval prompt a 4th time (01:06) and the worker restarted. Not retrying again on its own — for Arushi to approve or change by hand. SDR credit stays Evan.
   - D: outside 09:00–17:30, skipped. Held for 09:00 UK: Tameside "checked" reply; Certitude gentle reminder to Nikita.
   - F: Leadfeeder 3–4 Dec: 9 visits, all on 3 Dec and already synced at 23:10 (inploi staff, Tameside, Banham, small/non-ICP); nothing new.
+  - 03:06: nothing new (no alerts, forms, deals, team inputs; Leadfeeder 4 Dec: 0 visits). PIG owner change still waiting on Arushi.
