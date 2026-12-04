@@ -377,3 +377,9 @@
     - D: Certitude reminder went to Nikita (1796375226.314529). Arushi flagged it → re-checked: SDR Owner is James Crawford and James posted the #grwth Meeting Booked (1 Dec 12:09 UTC). Both Nikita DMs were the wrong recipient. Sent Nikita an apology/ignore note (1796378046.678939) and a first nudge to James (D0C3HPMJK38, 1796378047.109449). Runbook updated: verify sdr_owner + #grwth booker before every nudge/reminder.
     - D: MCC (422512018649) re-checked — Felix's own meeting (3 Dec, completed), no SDR Owner, pod SDR Matthew was right; stays "for Arushi".
     - B: Willem Jacobus (945620523239) — set empty company owner + SDR Owner on COY 476970534102 to Evan; routing post in HubSpot form thread (1796378081.919329), flags unverified ZA company / possible vendor, SLA Mon 12:00. Claude-in-Slack screening in same thread also says Unknown/junk.
+  - 10:06 + 11:06 (run late after worker restart, actions 11:42 UTC):
+    - C: New deal Certitude (551714418890, created 09:54 UTC, owner Jason). SDR Owner was Jason (AE) → set to James (29569627). Company account_status already Open Opportunity via workflow.
+    - D: Certitude nudge to James withdrawn: the deal exists, so no status ask. Follow-up DM to James (1796384562.891539). Nikita replied "This is James' account :)" and Arushi answered; nothing more needed there.
+    - B: no new form conversions since 10:07. Willem Jacobus: no reply from Evan yet (SLA Mon 12:00).
+    - A: #inbound-visits + #inbound-leads quiet. SDR DMs (Nikita, Matthew, Evan, James): no new replies.
+    - F: Leadfeeder today: Tba Group Holdings (LF 66949422, 122 staff, London) 08:58 UTC, hospitality page → /contact, no form submit (low intent 3.5). Noted for the EOD round-up; no alert. Southern Health NHS ISP range: privacy page only, ignored.
