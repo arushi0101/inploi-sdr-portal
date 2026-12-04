@@ -365,3 +365,4 @@
   - D: outside 09:00–17:30, skipped. Held for 09:00 UK: Tameside "checked" reply; Certitude gentle reminder to Nikita.
   - F: Leadfeeder 3–4 Dec: 9 visits, all on 3 Dec and already synced at 23:10 (inploi staff, Tameside, Banham, small/non-ICP); nothing new.
   - 03:06: nothing new (no alerts, forms, deals, team inputs; Leadfeeder 4 Dec: 0 visits). PIG owner change still waiting on Arushi.
+  - 03:35: PIG Hotel deal owner moved Evan → Felix (Arushi said try again); logged in deal-owner-log.
