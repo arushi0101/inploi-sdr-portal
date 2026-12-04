@@ -388,3 +388,4 @@
   - 14:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
   - 15:06: A–E nothing new. F: Leadfeeder sync run (14 visits 3–4 Dec, no change).
   - 16:06: A–E nothing new. F: Leadfeeder sync +1 visit (Dalia, US, 61 staff, homepage only — not ICP, no alert).
+  - 17:06: A, B, D, E nothing new. C: new deal Puregym AI expansion UK & Europe (551864971472, owner Felix, created 16:25 UTC) is an existing-customer expansion from the 3 Dec QBR with no #grwth booking post, so the owner stays Felix and SDR Owner stays empty (like Haven AI Expansion). No change. F: Leadfeeder sync, no new visits.
