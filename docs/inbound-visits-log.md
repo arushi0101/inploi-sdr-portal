@@ -407,3 +407,4 @@
 - 03:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 7 Dec, 0 visits so far; api/_visits.json unchanged.
 - 04:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 7 Dec, 0 visits; api/_visits.json unchanged.
 - 05:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 7 Dec, 0 visits; api/_visits.json unchanged.
+- 2026-12-07 05:37 UTC — Confirmation tasks created (Arushi request): 18 HubSpot tasks, 2 per far-out prospect meeting (D-7 and D-1, 09:00 UK), owned by booking SDR, linked to company (+deal where one exists). Gleeds (Nikita) 557129886959/557479129331; Bristol Airport (Matthew) 557131346135/557131336931; UAL (James) 557131341045/557130481853; Babcock (James) 557131341046/557479120063; ADI (Nikita) 557131341047/557131336934; Certitude (James) 557130483923/557479122121; Ramsay (James) 557131344074/557479122122; Bill's (Evan) 557479112901/557131344076; SpaMedica (Evan) 557129889017/557131344077.
