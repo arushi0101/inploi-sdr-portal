@@ -450,3 +450,7 @@
 - A: North Kent Colleges Group again (Dealfront alert ts 1796657582.511249). Claude in Slack scored it 1/10, unchanged from this morning. "Checked" reply posted (ts 1796659661.994359). Not added to HubSpot.
 - B–E: nothing new. No form conversions, new deals, No Show closures or new meetings, and no new #inbound-leads messages.
 - F: Leadfeeder sync added 2 visits: North Kent (blog page) and Beach Equity (1–10 staff VC firm, homepage via referral, no alert, not a prospect).
+
+### 2026-12-07 17:07 UTC — hourly run
+- A–E: nothing new. No new Dealfront alerts or thread replies, no form conversions, no new deals, No Show closures or meetings, and no new #inbound-leads messages.
+- F: Leadfeeder sync added 2 visits: inploi (internal, Direct) and Indeed (Cornerstone integration page via Google; a job board and partner, not a prospect). Neither triggered an alert.
