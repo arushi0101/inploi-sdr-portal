@@ -405,3 +405,4 @@
 - 01:06 UTC (before hours, no posts): A–E quiet (no alerts, forms, new deals or DM replies). F: Leadfeeder 6–7 Dec returned 3 visits (2 internal inploi, 1 Presto Finance privacy-page hit), all already in the 00:06 sync; api/_visits.json unchanged.
 - 02:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 6–7 Dec, same 3 visits as 01:06, nothing new; api/_visits.json unchanged.
 - 03:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 7 Dec, 0 visits so far; api/_visits.json unchanged.
+- 04:06 UTC (before hours, no posts): A–E quiet. F: Leadfeeder 7 Dec, 0 visits; api/_visits.json unchanged.
