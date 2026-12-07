@@ -96,3 +96,14 @@ Not changed: Hitachi Rail (479977248995, closed, Nikita). Never assigned to an A
 | 2026-12-07 | JD Sports Fashion (6441410038) + Manchester City Council (422512018649) | Pending: Account Status set to Meeting Booked 05:38 UTC (Arushi). If the Create New Deal workflow makes deals, KEEP them (Arushi, 7 Dec): owner Felix (511871441), SDR Owner Matthew (32364701) — Felix's own meetings, pod rule. No deal existed at 05:39 UTC. | — |
 | 2026-12-07 | JD Sports Fashion (552547372218) + Manchester City Council (552539066601) | Workflow created both deals 05:38 UTC after status → Meeting Booked. Kept (Arushi). JD: owner Matthew → Felix (511871441), SDR Owner Matthew kept. MCC: owner empty → Felix, SDR Owner empty → Matthew (32364701). Felix's own meetings, pod rule. Applied 05:40 UTC. | — |
 | 2026-12-07 | JD Sports Fashion (552547372218) + Manchester City Council (552539066601) | FINAL (supersedes the two rows above): Emerson flagged the #grwth alerts for Matt as wrong. Both were Felix's own meetings that had ALREADY happened (26 Nov, 3 Dec); deals were created retroactively by the workflow when Account Status was set to Meeting Booked. SDR Owner Matthew → empty, Deal Source → AE, owner stays Felix. Applied 06:06 UTC. DO NOT re-apply the pod rule to these two deals (step C must leave SDR Owner empty). | — |
+
+## 2026-12-07 06:35 UTC — Deal Source (`deal_source`) backfill from `discovery_meeting_channel` (Arushi's request)
+Scope: 45 sales-pipeline deals created since 2026-09-01 with `deal_source` blank. Only blanks filled; nothing overwritten. Evidence = #grwth "Booked > Complete" lines and the deal's Partner Company Name.
+- Customer Growth (12): 525377629377, 526801204456, 526801924298, 526827886792, 526828565736, 527355922676, 534632222958, 539885645023, 546324089031, 548202373309, 550447175903, 551864971472
+- Partner - Beamery: AIG 534672883905 (Partner Company Name = Beamery)
+- Partner - Tribepad: MHA 529405349074 (deal name), West Midlands Employers 522782604475 (Partner Company Name = Tribepad)
+- SDR (= SDR - Cold Call): Babcock 521546108152, Müller 535097086194, Pilgrims 535114281183, CMAC 540014559466 (all "booked on call")
+- SDR - Email: Dimensions 535052293343, ADI 551930432710
+- SDR - Webinar: Bill's 538608048346 (call following Harri webinar)
+- Event (Marketing - Event): Certitude 551714418890 (met at Care Strategy Forum)
+Left blank (no option or no clear evidence): Bristol Airport (ModusForce, no option), Essex Fire + Morson (Arctic Shores, no option), Siemens, Butlins, AJ Bell / MTC / SpaMedica / Aegon (IHR conference, booking method not stated), Maki & Ramen, Ole & Steen, V&C, Pets at Home (post conflicts with SDR label), Popeyes, Culina (no post found), Boots / JD / MCC (AE, method unknown), NHS Oxford (Founder, method unknown), TEST 551042888904, THE PIG 551615903952 + Harri 552304123097 (blank in both).
