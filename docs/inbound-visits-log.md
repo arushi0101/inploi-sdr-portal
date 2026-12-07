@@ -454,3 +454,9 @@
 ### 2026-12-07 17:07 UTC — hourly run
 - A–E: nothing new. No new Dealfront alerts or thread replies, no form conversions, no new deals, No Show closures or meetings, and no new #inbound-leads messages.
 - F: Leadfeeder sync added 2 visits: inploi (internal, Direct) and Indeed (Cornerstone integration page via Google; a job board and partner, not a prospect). Neither triggered an alert.
+
+- 2026-12-07 17:40 EOD (Mon):
+  - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row). api/_utms.json refreshed.
+  - 1 #inbound-visits: 2 alerts (North Kent Colleges Group ×2, 1/10), 1 company, 0 ICP. Posted C0BLTRVSEKA ts 1796665155.741019.
+  - 2 Forms today: none real (test contact 948163877095 excluded). Round-up posted C05CYATGALC ts 1796665160.582059. Still open: max-qa 940136727744 (Nikita, Lead Status New since 27 Nov). Willem 945620523239 is being worked by Evan (No Two-Way Contact, note today), so not listed as open.
+  - 0 Events sheet sync: running in a helper (results logged below when it finishes).
