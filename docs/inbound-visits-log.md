@@ -445,3 +445,8 @@
 - D. Meetings: PureGym scoping (Gong 557461497070 / Granola 557527595254). PureGym already has open deal 551864971472 (owner Felix), so nothing to do.
 - E. Leadfeeder: 8 visits today, all already stored (latest 13:56 UTC). No new companies.
 - F. No posts sent.
+
+### 2026-12-07 16:07 UTC — hourly run
+- A: North Kent Colleges Group again (Dealfront alert ts 1796657582.511249). Claude in Slack scored it 1/10, unchanged from this morning. "Checked" reply posted (ts 1796659661.994359). Not added to HubSpot.
+- B–E: nothing new. No form conversions, new deals, No Show closures or new meetings, and no new #inbound-leads messages.
+- F: Leadfeeder sync added 2 visits: North Kent (blog page) and Beach Equity (1–10 staff VC firm, homepage via referral, no alert, not a prospect).
