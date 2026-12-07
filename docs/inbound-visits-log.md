@@ -428,3 +428,7 @@
 - A: North Kent Colleges Group (Dealfront alert ts 1796641747.583049), Claude in Slack scored 1/10 (FE college, ~625 staff, low-volume hiring; one blog page via Google). Not in HubSpot, not added. "Checked" reply posted (ts 1796645232.234549).
 - B–E: nothing new.
 - F: Leadfeeder sync added 1 visit (Massaoke Ltd, privacy policy page).
+
+### 2026-12-07 13:07 UTC — hourly run
+- A–E: nothing new (no new Dealfront alerts or replies; no form conversions; no new deals or meetings needing action).
+- F: Leadfeeder sync added 1 visit: Pret A Manger (5 pages incl. Candidate Agent and Hiring Agent, ~9 min). No Dealfront Slack alert for it, so no routing post; Pret has an open deal with Jason.
