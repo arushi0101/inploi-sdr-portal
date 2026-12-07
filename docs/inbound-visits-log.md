@@ -414,3 +414,8 @@
   3. SDR Owner fills: on hold. JD/MCC credit removed after Emerson's flag (see deal-owner-log).
 - 2026-12-07 06:08 UTC — Emerson DM (05:56 UTC) re wrong #grwth alerts for Matt: cause = status change JD/MCC → Meeting Booked fired the Create New Deal workflow + #grwth alert for past meetings. Reply drafted in Arushi's Slack drafts (not sent; outside posting hours).
 - 07:06 UTC (before hours, no posts): A/B/E quiet (no alerts, no new form conversions, no new #inbound-leads messages). C: today's JD Sports 552547372218 and MCC 552539066601 left with SDR Owner empty per the FINAL deal-owner-log row; Harri 552304123097 left alone; no new closed-lost AE deals. D: before 09:00, skipped. F: Leadfeeder 6–7 Dec, the same 3 visits as earlier runs (2 internal inploi, 1 Presto Finance); api/_visits.json unchanged.
+
+### 2026-12-07 10:13 UTC — hourly run (covers the queued 08:06, 09:06 and 10:06 triggers)
+- A: no new #inbound-visits alerts since Saturday. B: no new form conversions. E: no new #inbound-leads messages. D: no new nudges (the only new upcoming meeting, PureGym scoping 7 Dec, has an open deal).
+- C: one change, logged in deal-owner-log.md (CMAC closed lost, No Show → back to Evan).
+- F: Leadfeeder sync added 1 visit (Portwest UC, candidate traffic via a Compass Group jobs site).

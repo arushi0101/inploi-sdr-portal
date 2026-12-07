@@ -108,3 +108,6 @@ Scope: 45 sales-pipeline deals created since 2026-09-01 with `deal_source` blank
 - Event (Marketing - Event): Certitude 551714418890 (met at Care Strategy Forum)
 Left blank (no option or no clear evidence): Bristol Airport (ModusForce, no option), Essex Fire + Morson (Arctic Shores, no option), Siemens, Butlins, AJ Bell / MTC / SpaMedica / Aegon (IHR conference, booking method not stated), Maki & Ramen, Ole & Steen, V&C, Pets at Home (post conflicts with SDR label), Popeyes, Culina (no post found), Boots / JD / MCC (AE, method unknown), NHS Oxford (Founder, method unknown), TEST 551042888904, THE PIG 551615903952 + Harri 552304123097 (blank in both).
 - 06:47 UTC follow-up (Arushi's request): THE PIG Hotel 551615903952 → Deal Source (discovery_meeting_channel) = SDR, Discovery Meeting Channel (deal_source) = SDR - Cold Call (Evan's #grwth post: "Booked via cold call").
+
+### 2026-12-07 10:12 UTC — closed without the meeting happening (C.5)
+- CMAC Group UK (540014559466): closed lost 7 Dec 10:06 UTC, reason "No Show". SDR Owner is Evan (29569626), so Deal owner moved from Felix (511871441) → Evan (29569626).
