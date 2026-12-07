@@ -459,4 +459,4 @@
   - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row). api/_utms.json refreshed.
   - 1 #inbound-visits: 2 alerts (North Kent Colleges Group ×2, 1/10), 1 company, 0 ICP. Posted C0BLTRVSEKA ts 1796665155.741019.
   - 2 Forms today: none real (test contact 948163877095 excluded). Round-up posted C05CYATGALC ts 1796665160.582059. Still open: max-qa 940136727744 (Nikita, Lead Status New since 27 Nov). Willem 945620523239 is being worked by Evan (No Two-Way Contact, note today), so not listed as open.
-  - 0 Events sheet sync: running in a helper (results logged below when it finishes).
+  - 0 Events sheet sync (helper, read-only): 12 events, rows 924 → 935 (11 new RL Summit rows), contact links 359 → 363, company links 614 → 621, no links lost. icp_updates.json: 4 fillable, 0 conflicts. Re-checked all as still empty, then set ICP Fit NO + ICP Status on BNY Mellon 476314218737, Brand Partnership Group 476525492464 and Booking.com 113895452916 (this clears Friday's pending BNY/BPG writes). HELD for Arushi again: QIH Group 476368366797 (the sheet's reasoning is about "Quantum", so it may be the wrong company).
