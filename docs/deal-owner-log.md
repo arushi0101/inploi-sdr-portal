@@ -111,3 +111,4 @@ Left blank (no option or no clear evidence): Bristol Airport (ModusForce, no opt
 
 ### 2026-12-07 10:12 UTC — closed without the meeting happening (C.5)
 - CMAC Group UK (540014559466): closed lost 7 Dec 10:06 UTC, reason "No Show". SDR Owner is Evan (29569626), so Deal owner moved from Felix (511871441) → Evan (29569626).
+| 2026-12-08 | THE PIG Hotel (551615903952) | PENDING: Deal owner Felix (511871441) → Evan (29569626) | Closed lost "No Show" 14:34 UTC, SDR Owner Evan (C.5). HubSpot write hung on the approval prompt twice (15:06, 16:06) and the worker restarted; not retried. For Arushi. |
