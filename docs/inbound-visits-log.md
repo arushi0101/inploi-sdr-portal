@@ -476,3 +476,4 @@
   - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row). api/_utms.json refreshed.
   - 1 #inbound-visits: 2 alerts (London Diocesan Fund 1/10, Public Service Ombudsman 1/10), 2 companies, 0 ICP. Posted C0BLTRVSEKA ts 1796751559.716369.
   - 2 Forms today: none (no conversions today). Round-up posted C05CYATGALC ts 1796751560.176669. Still open: max-qa 940136727744 (Nikita, Lead Status New since 27 Nov). Willem 945620523239 with Evan (No Two-Way Contact), not listed.
+  - 0 Events sheet sync (helper, read-only): sheet unchanged; 12 events, 935 rows, 363 contact links, 621 company links, none lost. Only change: RS Group PLC company 199886896347 → 477943686353 (HubSpot merge) on 2 rows. Contact 346516707554 carried forward (email changed in HubSpot). icp_updates.json: 1 fillable, 0 conflicts — QIH Group 476368366797 HELD for Arushi again (sheet reasoning is about "Quantum"). No HubSpot writes.
