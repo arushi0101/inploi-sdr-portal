@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:39:08Z",
+ "updatedAt": "2026-12-08T17:39:09Z",
  "utms": {
   "chatgpt.com / ai-assistant / (no campaign)": {
    "firstSeen": "2026-11-29",
@@ -55,9 +55,9 @@
    "firstSeen": "2026-08-19",
    "formIds": [],
    "inTracker": false,
-   "lastSeen": "2026-11-07",
+   "lastSeen": "2026-12-08",
    "loggedOn": "2026-11-18",
-   "visits": 7
+   "visits": 9
   },
   "substack / email / (no campaign)": {
    "firstSeen": "2026-11-04",
