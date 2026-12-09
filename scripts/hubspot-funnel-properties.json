@@ -1,0 +1,554 @@
+{
+ "companies": [
+  {
+   "name": "funnel_stage",
+   "label": "Funnel stage",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Only moves forward, except Closed Lost / Disqualified, which can reopen to SQL when a new deal is created. Filled by: Workflows W1\u2013W5",
+   "options": [
+    {
+     "label": "Lead",
+     "value": "Lead",
+     "displayOrder": 0
+    },
+    {
+     "label": "MQL",
+     "value": "MQL",
+     "displayOrder": 1
+    },
+    {
+     "label": "SQL",
+     "value": "SQL",
+     "displayOrder": 2
+    },
+    {
+     "label": "SAO",
+     "value": "SAO",
+     "displayOrder": 3
+    },
+    {
+     "label": "Customer",
+     "value": "Customer",
+     "displayOrder": 4
+    },
+    {
+     "label": "Closed Lost",
+     "value": "Closed Lost",
+     "displayOrder": 5
+    },
+    {
+     "label": "Disqualified",
+     "value": "Disqualified",
+     "displayOrder": 6
+    }
+   ]
+  },
+  {
+   "name": "funnel_lead_date",
+   "label": "Funnel lead date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once, never overwritten. Filled by: W6 (copied from first contact)"
+  },
+  {
+   "name": "funnel_mql_date",
+   "label": "Funnel MQL date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once. Filled by: W6 (copied from first MQL contact)"
+  },
+  {
+   "name": "funnel_sql_date",
+   "label": "Funnel SQL date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once: the date the first new-business deal is created in the Sales Pipeline. Filled by: W1"
+  },
+  {
+   "name": "funnel_sao_date",
+   "label": "Funnel SAO date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once: the date a new-business deal first reaches Demo or later. Filled by: W2"
+  },
+  {
+   "name": "funnel_customer_date",
+   "label": "Funnel customer date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once: the date the first new-business deal is Closed Won. Filled by: W3"
+  },
+  {
+   "name": "funnel_closed_lost_date",
+   "label": "Funnel closed lost date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Latest loss with no other open deal. Filled by: W4"
+  },
+  {
+   "name": "funnel_disqualified_date",
+   "label": "Funnel disqualified date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Latest disqualification. Filled by: W4"
+  },
+  {
+   "name": "funnel_source",
+   "label": "Funnel source",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Set once (first source wins). Manual overrides by import only. Filled by: W7 (copied from first lead contact)",
+   "options": [
+    {
+     "label": "Event",
+     "value": "Event",
+     "displayOrder": 0
+    },
+    {
+     "label": "Webinar",
+     "value": "Webinar",
+     "displayOrder": 1
+    },
+    {
+     "label": "Form Submission",
+     "value": "Form Submission",
+     "displayOrder": 2
+    },
+    {
+     "label": "Cold data (ICP Add)",
+     "value": "Cold data (ICP Add)",
+     "displayOrder": 3
+    },
+    {
+     "label": "Website Visitor",
+     "value": "Website Visitor",
+     "displayOrder": 4
+    },
+    {
+     "label": "SDR sourced",
+     "value": "SDR sourced",
+     "displayOrder": 5
+    },
+    {
+     "label": "AE sourced",
+     "value": "AE sourced",
+     "displayOrder": 6
+    },
+    {
+     "label": "Partner",
+     "value": "Partner",
+     "displayOrder": 7
+    },
+    {
+     "label": "Founder-led",
+     "value": "Founder-led",
+     "displayOrder": 8
+    }
+   ]
+  },
+  {
+   "name": "funnel_exclude",
+   "label": "Funnel exclude",
+   "type": "bool",
+   "fieldType": "booleancheckbox",
+   "groupName": "inploi_funnel",
+   "description": "Ticked = left out of every funnel report. Filled by: Import (partner list) + W8",
+   "options": [
+    {
+     "label": "Yes",
+     "value": "true",
+     "displayOrder": 0
+    },
+    {
+     "label": "No",
+     "value": "false",
+     "displayOrder": 1
+    }
+   ]
+  },
+  {
+   "name": "funnel_exclude_reason",
+   "label": "Funnel exclude reason",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Required when Funnel exclude is ticked. Filled by: Import + W8 + by hand",
+   "options": [
+    {
+     "label": "inploi staff",
+     "value": "inploi staff",
+     "displayOrder": 0
+    },
+    {
+     "label": "Test record",
+     "value": "Test record",
+     "displayOrder": 1
+    },
+    {
+     "label": "Partner",
+     "value": "Partner",
+     "displayOrder": 2
+    },
+    {
+     "label": "Vendor / supplier",
+     "value": "Vendor / supplier",
+     "displayOrder": 3
+    },
+    {
+     "label": "Existing customer",
+     "value": "Existing customer",
+     "displayOrder": 4
+    },
+    {
+     "label": "Duplicate",
+     "value": "Duplicate",
+     "displayOrder": 5
+    },
+    {
+     "label": "Over company cap",
+     "value": "Over company cap",
+     "displayOrder": 6
+    }
+   ]
+  },
+  {
+   "name": "funnel_stage_20oct",
+   "label": "Funnel stage on 20 Oct",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Never changed after import. Filled by: One-off import of the \"20 Oct baseline\" tab",
+   "options": [
+    {
+     "label": "Lead",
+     "value": "Lead",
+     "displayOrder": 0
+    },
+    {
+     "label": "MQL",
+     "value": "MQL",
+     "displayOrder": 1
+    },
+    {
+     "label": "SQL",
+     "value": "SQL",
+     "displayOrder": 2
+    },
+    {
+     "label": "SAO",
+     "value": "SAO",
+     "displayOrder": 3
+    },
+    {
+     "label": "Customer",
+     "value": "Customer",
+     "displayOrder": 4
+    },
+    {
+     "label": "Closed Lost",
+     "value": "Closed Lost",
+     "displayOrder": 5
+    },
+    {
+     "label": "Disqualified",
+     "value": "Disqualified",
+     "displayOrder": 6
+    }
+   ]
+  },
+  {
+   "name": "funnel_first_year_value",
+   "label": "Funnel first-year value",
+   "type": "number",
+   "fieldType": "number",
+   "groupName": "inploi_funnel",
+   "description": "Set once. Filled by: W3 (copied from the won deal Amount) / import for older customers"
+  },
+  {
+   "name": "sdr_first_outreach_date",
+   "label": "SDR first outreach date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once: Account Status first leaves New. Filled by: W10"
+  },
+  {
+   "name": "sdr_meeting_booked_date",
+   "label": "SDR meeting booked date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Overwritten on every new booking (latest). Filled by: W11"
+  },
+  {
+   "name": "sdr_first_meeting_booked_date",
+   "label": "SDR first meeting booked date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once. Filled by: W11"
+  },
+  {
+   "name": "sdr_meeting_booked_by",
+   "label": "SDR meeting booked by",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Overwritten with each booking. Filled by: W11 (copies SDR Owner) or by hand",
+   "options": []
+  }
+ ],
+ "contacts": [
+  {
+   "name": "funnel_contact_stage",
+   "label": "Funnel contact stage",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Lead \u2192 MQL only. Replaces the Lead / MQL use of Demand Funnel (which stays for history). Filled by: W6, W9, Claude (event and inbound ICP checks)",
+   "options": [
+    {
+     "label": "Lead",
+     "value": "Lead",
+     "displayOrder": 0
+    },
+    {
+     "label": "MQL",
+     "value": "MQL",
+     "displayOrder": 1
+    },
+    {
+     "label": "Not ICP",
+     "value": "Not ICP",
+     "displayOrder": 2
+    }
+   ]
+  },
+  {
+   "name": "funnel_lead_date",
+   "label": "Funnel lead date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once, the day the contact becomes a Lead. Import for older records: no Create-date fallback. Filled by: W6"
+  },
+  {
+   "name": "funnel_mql_date",
+   "label": "Funnel MQL date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once, the day the contact becomes an MQL (event MQLs: the event date). Filled by: W6"
+  },
+  {
+   "name": "funnel_source",
+   "label": "Funnel source",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Set once (first source wins). Filled by: W7",
+   "options": [
+    {
+     "label": "Event",
+     "value": "Event",
+     "displayOrder": 0
+    },
+    {
+     "label": "Webinar",
+     "value": "Webinar",
+     "displayOrder": 1
+    },
+    {
+     "label": "Form Submission",
+     "value": "Form Submission",
+     "displayOrder": 2
+    },
+    {
+     "label": "Cold data (ICP Add)",
+     "value": "Cold data (ICP Add)",
+     "displayOrder": 3
+    },
+    {
+     "label": "Website Visitor",
+     "value": "Website Visitor",
+     "displayOrder": 4
+    },
+    {
+     "label": "SDR sourced",
+     "value": "SDR sourced",
+     "displayOrder": 5
+    },
+    {
+     "label": "AE sourced",
+     "value": "AE sourced",
+     "displayOrder": 6
+    },
+    {
+     "label": "Partner",
+     "value": "Partner",
+     "displayOrder": 7
+    },
+    {
+     "label": "Founder-led",
+     "value": "Founder-led",
+     "displayOrder": 8
+    }
+   ]
+  },
+  {
+   "name": "funnel_source_detail",
+   "label": "Funnel source detail",
+   "type": "string",
+   "fieldType": "text",
+   "groupName": "inploi_funnel",
+   "description": "Set once. Filled by: W7 / import"
+  },
+  {
+   "name": "funnel_counts",
+   "label": "Counts in funnel",
+   "type": "bool",
+   "fieldType": "booleancheckbox",
+   "groupName": "inploi_funnel",
+   "description": "Ticked for the first 2 leads and 1 MQL per company, not excluded. Filled by: W12 (or nightly Claude job)",
+   "options": [
+    {
+     "label": "Yes",
+     "value": "true",
+     "displayOrder": 0
+    },
+    {
+     "label": "No",
+     "value": "false",
+     "displayOrder": 1
+    }
+   ]
+  },
+  {
+   "name": "funnel_exclude_reason",
+   "label": "Funnel exclude reason",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "Filled = left out. Filled by: W8 + by hand",
+   "options": [
+    {
+     "label": "inploi staff",
+     "value": "inploi staff",
+     "displayOrder": 0
+    },
+    {
+     "label": "Test record",
+     "value": "Test record",
+     "displayOrder": 1
+    },
+    {
+     "label": "Partner",
+     "value": "Partner",
+     "displayOrder": 2
+    },
+    {
+     "label": "Vendor / supplier",
+     "value": "Vendor / supplier",
+     "displayOrder": 3
+    },
+    {
+     "label": "Existing customer",
+     "value": "Existing customer",
+     "displayOrder": 4
+    },
+    {
+     "label": "Duplicate",
+     "value": "Duplicate",
+     "displayOrder": 5
+    },
+    {
+     "label": "Over company cap",
+     "value": "Over company cap",
+     "displayOrder": 6
+    }
+   ]
+  },
+  {
+   "name": "funnel_event",
+   "label": "Funnel event",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "First event attended; later events go in \"Event\" (existing, multi). Filled by: Events-sheet import after each event",
+   "options": []
+  },
+  {
+   "name": "funnel_event_date",
+   "label": "Funnel event date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Date of that event. Filled by: Events-sheet import"
+  },
+  {
+   "name": "funnel_event_attendance",
+   "label": "Event attendance",
+   "type": "enumeration",
+   "fieldType": "select",
+   "groupName": "inploi_funnel",
+   "description": "The existing Event Attendace field has no No-show option, so a clean field is proposed. Filled by: Events-sheet import",
+   "options": [
+    {
+     "label": "Attended",
+     "value": "Attended",
+     "displayOrder": 0
+    },
+    {
+     "label": "No-show",
+     "value": "No-show",
+     "displayOrder": 1
+    },
+    {
+     "label": "Registered only",
+     "value": "Registered only",
+     "displayOrder": 2
+    }
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "name": "funnel_deal_counts",
+   "label": "Counts in new-business funnel",
+   "type": "bool",
+   "fieldType": "booleancheckbox",
+   "groupName": "inploi_funnel",
+   "description": "Ticked when pipeline = Sales Pipeline, Deal type = New Customer, name not \"test\", company not excluded. Filled by: W13",
+   "options": [
+    {
+     "label": "Yes",
+     "value": "true",
+     "displayOrder": 0
+    },
+    {
+     "label": "No",
+     "value": "false",
+     "displayOrder": 1
+    }
+   ]
+  },
+  {
+   "name": "funnel_deal_sao_date",
+   "label": "Funnel SAO date",
+   "type": "date",
+   "fieldType": "date",
+   "groupName": "inploi_funnel",
+   "description": "Set once: first time the deal reaches Demo or later. Filled by: W2"
+  }
+ ]
+}
