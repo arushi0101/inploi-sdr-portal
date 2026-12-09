@@ -6,7 +6,7 @@ listed in inploi_GTM_Campaign_Tracker (Campaigns tab). Anything marked NO should
 
 | Source / medium / campaign | First seen | Last seen | Form leads | Visits | In tracker |
 |---|---|---|---|---|---|
-| linkedin / social / (no campaign) | 2026-08-19 | 2026-12-08 | 0 | 9 | NO |
+| linkedin / social / (no campaign) | 2026-08-19 | 2026-12-08 | 0 | 10 | NO |
 | chatgpt.com / ai-assistant / (no campaign) | 2026-11-29 | 2026-11-30 | 0 | 3 | NO |
 | dealfront promote / cpc / (no campaign) | 2026-10-31 | 2026-11-28 | 0 | 2 | NO |
 | claude.ai / ai-assistant / (no campaign) | 2026-11-23 | 2026-11-23 | 0 | 1 | NO |
