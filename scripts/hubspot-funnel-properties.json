@@ -6,7 +6,7 @@
    "type": "enumeration",
    "fieldType": "select",
    "groupName": "inploi_funnel",
-   "description": "Only moves forward, except Closed Lost / Disqualified, which can reopen to SQL when a new deal is created. Filled by: Workflows W1\u2013W5",
+   "description": "New-logo stage of the company (one count per company). Moves forward only; Closed Lost / Disqualified can reopen to SQL when a new discovery meeting is booked. Filled by workflows W2, W3, W4, W6, W11.",
    "options": [
     {
      "label": "Lead",
@@ -67,7 +67,7 @@
    "type": "date",
    "fieldType": "date",
    "groupName": "inploi_funnel",
-   "description": "Set once: the date the first new-business deal is created in the Sales Pipeline. Filled by: W1"
+   "description": "Set once (Europe/London): the day the discovery meeting is booked, not the day the deal is created. Filled by W11."
   },
   {
    "name": "funnel_sao_date",
@@ -75,7 +75,7 @@
    "type": "date",
    "fieldType": "date",
    "groupName": "inploi_funnel",
-   "description": "Set once: the date a new-business deal first reaches Demo or later. Filled by: W2"
+   "description": "Set once: the day a new-business Sales deal first reaches Demo or later. The live SAO count is companies at SAO with the deal still open. Filled by W2."
   },
   {
    "name": "funnel_customer_date",
@@ -210,13 +210,13 @@
      "displayOrder": 4
     },
     {
-     "label": "Duplicate",
-     "value": "Duplicate",
+     "label": "Ex client",
+     "value": "Ex client",
      "displayOrder": 5
     },
     {
-     "label": "Over company cap",
-     "value": "Over company cap",
+     "label": "Duplicate",
+     "value": "Duplicate",
      "displayOrder": 6
     }
    ]
@@ -272,7 +272,7 @@
    "type": "number",
    "fieldType": "number",
    "groupName": "inploi_funnel",
-   "description": "Set once. Filled by: W3 (copied from the won deal Amount) / import for older customers"
+   "description": "Set once from the won Sales deal amount_in_home_currency (not amount). Filled by W3 / import for older customers."
   },
   {
    "name": "sdr_first_outreach_date",
@@ -346,7 +346,7 @@
    "type": "enumeration",
    "fieldType": "select",
    "groupName": "inploi_funnel",
-   "description": "Lead \u2192 MQL only. Replaces the Lead / MQL use of Demand Funnel (which stays for history). Filled by: W6, W9, Claude (event and inbound ICP checks)",
+   "description": "Person-level record of Lead / MQL / Not ICP. Feeds the company stamp (W6); contacts are not counted.",
    "options": [
     {
      "label": "Lead",
@@ -445,26 +445,6 @@
    "description": "Set once. Filled by: W7 / import"
   },
   {
-   "name": "funnel_counts",
-   "label": "Counts in funnel",
-   "type": "bool",
-   "fieldType": "booleancheckbox",
-   "groupName": "inploi_funnel",
-   "description": "Ticked for the first 2 leads and 1 MQL per company, not excluded. Filled by: W12 (or nightly Claude job)",
-   "options": [
-    {
-     "label": "Yes",
-     "value": "true",
-     "displayOrder": 0
-    },
-    {
-     "label": "No",
-     "value": "false",
-     "displayOrder": 1
-    }
-   ]
-  },
-  {
    "name": "funnel_exclude_reason",
    "label": "Funnel exclude reason",
    "type": "enumeration",
@@ -498,13 +478,13 @@
      "displayOrder": 4
     },
     {
-     "label": "Duplicate",
-     "value": "Duplicate",
+     "label": "Ex client",
+     "value": "Ex client",
      "displayOrder": 5
     },
     {
-     "label": "Over company cap",
-     "value": "Over company cap",
+     "label": "Duplicate",
+     "value": "Duplicate",
      "displayOrder": 6
     }
    ]
