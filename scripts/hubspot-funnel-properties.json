@@ -305,7 +305,38 @@
    "fieldType": "select",
    "groupName": "inploi_funnel",
    "description": "Overwritten with each booking. Filled by: W11 (copies SDR Owner) or by hand",
-   "options": []
+   "options": [
+    {
+     "label": "James Crawford",
+     "value": "James Crawford",
+     "displayOrder": 0
+    },
+    {
+     "label": "Nikita Rohwer",
+     "value": "Nikita Rohwer",
+     "displayOrder": 1
+    },
+    {
+     "label": "Matthew Meehan",
+     "value": "Matthew Meehan",
+     "displayOrder": 2
+    },
+    {
+     "label": "Evan Williams",
+     "value": "Evan Williams",
+     "displayOrder": 3
+    },
+    {
+     "label": "Annie Claassens",
+     "value": "Annie Claassens",
+     "displayOrder": 4
+    },
+    {
+     "label": "N/A",
+     "value": "N/A",
+     "displayOrder": 5
+    }
+   ]
   }
  ],
  "contacts": [
@@ -481,11 +512,10 @@
   {
    "name": "funnel_event",
    "label": "Funnel event",
-   "type": "enumeration",
-   "fieldType": "select",
+   "type": "string",
+   "fieldType": "text",
    "groupName": "inploi_funnel",
-   "description": "First event attended; later events go in \"Event\" (existing, multi). Filled by: Events-sheet import after each event",
-   "options": []
+   "description": "First event attended; later events go in \"Event\" (existing, multi). Filled by: Events-sheet import after each event (Free text for now; switch to a dropdown once the event list is agreed.)"
   },
   {
    "name": "funnel_event_date",
