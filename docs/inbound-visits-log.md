@@ -550,3 +550,9 @@
 - E: Nikita (U091M9CPELB) asked in that thread whether Greater Jobs is already a customer (ts 1796914947.505239). Claude in Slack had answered yes; our routing note confirmed it. Not a DQ; no HubSpot change.
 - C: deals modified since 14:05 UTC: closed legacy deals plus open customer/expansion deals (David Lloyd, Center Parcs, VFC, Haven AI Expansion, Warner Leisure, PureGym; reviewed or >30 days) and prospect deals with AE + SDR set (Eurocell, Jet2, Maki & Ramen, Care Dorset, Ian Williams). New meeting: NG Bailey weekly sync (CS). No changes.
 - D: 55 upcoming meetings scanned, no flags. F: Leadfeeder added 4 visits (Newport, Rochdale 13 pageviews via direct, plus candidate traffic from Oxford Health and Compass jobs sites). api/_visits.json now 2040.
+
+### 2026-12-10 16:06 UTC (hourly)
+- A: Rochdale Borough Council (199919277251, alert ts 1796916870.440489, visit 14:56 UTC, direct, 15 pageviews; same visit as the 14:59 grader run). Claude in Slack 3/10 (existing customer via The Collaboration, Felix's account). No open deal or meeting on the Rochdale record, so AE rule not applied. "Checked" reply posted (ts 1796918813.465839). No HubSpot change.
+- B: no new form conversions (Rochdale 937824707775 handled at 15:06). E: no new team messages since the 15:06 run.
+- C: deals modified since 15:05 UTC: customer/older deals (Harri-owner 36304602 US health deals, AIG, Harrods RFI, Center Parcs) and prospect deals with AE + SDR set (ABM UK, Jet2, NCG POC, Ian Williams). No changes.
+- D: 55 upcoming meetings scanned, no flags. F: Leadfeeder, no new visits (2040).
