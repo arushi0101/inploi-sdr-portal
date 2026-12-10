@@ -567,3 +567,4 @@
   - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row).
   - 1 #inbound-visits: 2 alerts, 2 companies, 0 ICP (Newport City Council 4/10, Rochdale Borough Council 3/10). Posted C0BLTRVSEKA ts 1796924458.921969.
   - 2 Forms today: 1 audit unlock (contact 937824707775, Rochdale 199919277251, run on apply.greater.jobs = The Collaboration customer portal). Point Felix; contact owner Nikita kept; company left unassigned (customer case, flagged to Arushi). Company note 558719458548 (owner Felix). Round-up posted C05CYATGALC ts 1796924459.276139. Still open: max-qa 940136727744 (Nikita).
+- 18:06 UTC (Thu): A–E quiet (no new alerts or replies, including none on the EOD posts; no new forms, deal changes or SDR inputs). C: only the already-reviewed customer deals and Ian Williams (Jason/James, correct). D: after 17:30 UK, skipped. F: Leadfeeder sync, no new visits (2040 total).
