@@ -562,3 +562,8 @@
 - C: deals modified since 16:05 UTC: closed legacy deals and customer/older deals (Center Parcs, AIG, Harrods RFI, Warner Leisure, PureGym) plus prospect deals with AE + SDR set (ABM UK, NCG POC, Ian Williams). New meeting: "Inploi Proposal review" 17 Dec (CS owner 38079469, skipped). No changes.
 - D: 56 upcoming meetings scanned, no flags. F: Leadfeeder, no new visits (2040).
 - GitHub returned 503 (credential service unavailable) on pull; push retried below.
+- 2026-12-10 17:40 EOD (Thu):
+  - 0 Events sheet sync (read-only): 12 events, 935 rows, 363 contact links, 621 company links, none lost (29 companies re-fetched by ID; contacts 346516707554 and 931247577280 carried forward by ID). Only syncedAt changed in api/_events.json. QIH Group 476368366797 ICP fill HELD for Arushi again. No HubSpot writes.
+  - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row).
+  - 1 #inbound-visits: 2 alerts, 2 companies, 0 ICP (Newport City Council 4/10, Rochdale Borough Council 3/10). Posted C0BLTRVSEKA ts 1796924458.921969.
+  - 2 Forms today: 1 audit unlock (contact 937824707775, Rochdale 199919277251, run on apply.greater.jobs = The Collaboration customer portal). Point Felix; contact owner Nikita kept; company left unassigned (customer case, flagged to Arushi). Company note 558719458548 (owner Felix). Round-up posted C05CYATGALC ts 1796924459.276139. Still open: max-qa 940136727744 (Nikita).
