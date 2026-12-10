@@ -506,3 +506,8 @@
 - A: no new Dealfront alerts in #inbound-visits. B: no new form conversions (last is Social4You 07:11 on 9 Dec, DQ'd). E: no new messages in #inbound-leads.
 - C: overnight bulk edits touched 67 sales-pipeline deals; the only open recent ones matching the criteria are Haven AI Expansion (excluded), PureGym (customer expansion) and Foxtons (leave alone). No changes.
 - D: skipped (before 09:00 UK). F: Leadfeeder sync added 3 visits (privacy policy and home page, small/consumer companies), api/_visits.json now 2028 visits.
+
+### 2026-12-10 08:06 UTC (hourly)
+- A: no new Dealfront alerts. B: no new form conversions. E: no new messages in #inbound-leads or replies in #inbound-visits.
+- C: deals modified since 07:05 UTC were BrightSpring (closed, 2025) and Arushi's TEST closed-won check deal (not sales pipeline). No changes.
+- D: skipped (before 09:00 UK). F: Leadfeeder sync added 1 visit (inploi's own office), api/_visits.json now 2029 visits.
