@@ -505,7 +505,7 @@
 ### 2026-12-10 07:06 UTC (hourly, before 09:00 UK: no posts)
 - A: no new Dealfront alerts in #inbound-visits. B: no new form conversions (last is Social4You 07:11 on 9 Dec, DQ'd). E: no new messages in #inbound-leads.
 - C: overnight bulk edits touched 67 sales-pipeline deals; the only open recent ones matching the criteria are Haven AI Expansion (excluded), PureGym (customer expansion) and Foxtons (leave alone). No changes.
-- D: skipped (before 09:00 UK). F: Leadfeeder sync added 3 visits (privacy policy and home page, small/consumer companies), api/_visits.json now 2028 visits.
+- D: skipped (before 09:00 UK). F: Leadfeeder sync added 3 visits (privacy policy and home page: a confectionery brand, inploi's own office and one other company), api/_visits.json now 2028 visits.
 
 ### 2026-12-10 08:06 UTC (hourly)
 - A: no new Dealfront alerts. B: no new form conversions. E: no new messages in #inbound-leads or replies in #inbound-visits.
