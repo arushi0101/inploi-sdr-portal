@@ -590,3 +590,10 @@
 - D: 53 meetings checked, no flags (Potens ATS discovery is CS-owned, skipped).
 - E: nothing to post.
 - F: Leadfeeder sync 10–11 Dec, 0 new visits (2045 total).
+
+## 2026-12-11 17:06 UTC (hourly)
+- A/B: no new form fills or Dealfront alerts; #inbound-visits and #inbound-leads quiet.
+- C: deal edits reviewed, no changes (Culina Group Felix/James – SDR already set, kept; Potens deal >30 days old). Practice Plus Group 553300828378 still Matthew/Matthew (left, awaiting Arushi).
+- D: 53 meetings checked, no flags.
+- E: nothing to post.
+- F: Leadfeeder sync, 2 new visits (2047 total): Pret A Manger (existing customer/open deal with Jason – homepage + holiday & leisure page) and The Escape Game Nashville (US, privacy page only). No Dealfront alert, so no routing post.
