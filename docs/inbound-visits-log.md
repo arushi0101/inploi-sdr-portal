@@ -597,3 +597,9 @@
 - D: 53 meetings checked, no flags.
 - E: nothing to post.
 - F: Leadfeeder sync, 2 new visits (2047 total): Pret A Manger (existing customer/open deal with Jason – homepage + holiday & leisure page) and The Escape Game Nashville (US, privacy page only). No Dealfront alert, so no routing post.
+- 2026-12-11 17:40 EOD (Fri):
+  - 0 Events sheet sync (read-only): 12 events, 935 rows, 363 contact links, 621 company links, none lost (29 companies re-fetched by ID; contacts 346516707554 and 931247577280 carried forward by ID). Only syncedAt changed in api/_events.json. QIH Group 476368366797 ICP fill HELD for Arushi again. No HubSpot writes.
+  - 1b UTM register: 8 UTMs, none new; 8 not in tracker (Campaigns tab still only has the example row).
+  - 1 #inbound-visits: 1 alert, 1 company, 0 ICP (Hamberley Care Homes 5/10, Evan's account). Posted C0BLTRVSEKA ts 1797010786.221509.
+  - 2 Forms today: none (only internal demo-sink.inploi.com release-notes test 951328934136, excluded). Round-up posted C05CYATGALC ts 1797010797.231529. Still open: none (max-qa 940136727744 now Lead Status Not Qualified).
+  - 3 Weekly report (7–11 Dec): 3a no round-robin needed (Rochdale 199919277251 left unassigned as the customer case pending Arushi; socialforyou.pl spam/DQ; demo-sink tests internal). Posted C05CYATGALC ts 1797010801.382119. The dashboard's fmt=slack output listed 4 demo-sink.inploi.com test sign-ups under "Other forms" (its internal filter misses that subdomain), so that table was left out and the header count corrected; the Rochdale contact's email was shown as a "Contact" link instead. Weekly summary reply posted in thread (1 DQ: Social4You; feedback: James 9 Dec, Nikita 10 Dec; no new UTMs).
