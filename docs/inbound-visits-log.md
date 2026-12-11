@@ -576,3 +576,10 @@
 - 12:06 UTC (Fri): A/B/E quiet (no new alerts, forms or SDR inputs). C: Practice Plus Group 553300828378 unchanged (still Matthew/Matthew, no new meeting yet; still for Arushi). 806 sales deals edited 12:01 UTC by a different integration (app 30414272, HubSpot user 41791103; not this routine's app 57133870): backfilled the new deal properties deal_origin and deal_origin_channel (both created 11:50 UTC today). No owner or SDR Owner changes. Flagged to Arushi in chat; nothing changed by this routine. D: 58 meetings checked, no flags. F: Leadfeeder sync, no new visits (2044 total).
 - 13:06 UTC (Fri): A/B/E quiet (no new alerts, forms or SDR inputs). C: Pret A Manger (Jason/James, correct) and PureGym expansion (reviewed customer deal); Practice Plus Group 553300828378 still Matthew/Matthew, no new meeting yet (still for Arushi). D: 56 meetings checked, no flags. F: Leadfeeder sync added 1 visit: Queen Mary Innovation on /cookies via theperfumeshopjobs.com (candidate traffic from a customer jobs site), 2045 total.
 - 14:06 UTC (Fri): A/B/E quiet (no new alerts, forms or SDR inputs). C: Pret A Manger (Jason/James, correct) and PureGym expansion (reviewed); Practice Plus Group 553300828378 still Matthew/Matthew, no new meeting (still for Arushi). D: 55 meetings checked, no flags. F: Leadfeeder sync, no new visits (2045 total).
+
+## 2026-12-11 15:06 UTC (hourly)
+- A/B: no new form fills or Dealfront alerts; #inbound-visits and #inbound-leads quiet since last run.
+- C: open-deal owner/SDR checks unchanged; Practice Plus Group 553300828378 still Matthew/Matthew (left, awaiting Arushi).
+- D: 53 meetings checked, no flags (new: Carlisle weekly sync – CS; Felix x Gab proposal catch up).
+- E: nothing to post.
+- F: Leadfeeder sync 10–11 Dec, 0 new visits (2045 total).
