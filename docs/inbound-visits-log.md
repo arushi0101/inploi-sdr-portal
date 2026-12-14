@@ -647,3 +647,8 @@
 - C: no new deals to review.
 - D: 56 upcoming meetings checked, no flags.
 - Leadfeeder: +1 visit (DLL, Dutch asset-finance group, privacy page on mobile). Not ICP; no alert.
+- 2026-12-14 17:40 EOD (Mon):
+  - 1b UTMs: register now 9 UTMs; new today: ig / social (Instagram link-in-bio); 9 not in the campaign tracker (tracker still only has 202610_paidad_example).
+  - 1 #inbound-visits post ts 1797269955.633849: quiet day, 0 alerts, 0 ICP.
+  - 2 #inbound-leads round-up ts 1797269956.017189: no demo/audit forms today (latest external form 10 Dec), 0 DQ, no team feedback, still open none.
+  - 3: Monday, no weekly report.

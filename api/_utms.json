@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:39:14Z",
+ "updatedAt": "2026-12-14T17:38:57Z",
  "utms": {
   "chatgpt.com / ai-assistant / (no campaign)": {
    "firstSeen": "2026-11-29",
@@ -51,13 +51,21 @@
    "loggedOn": "2026-11-18",
    "visits": 0
   },
+  "ig / social / (no campaign)": {
+   "firstSeen": "2026-12-14",
+   "formIds": [],
+   "inTracker": false,
+   "lastSeen": "2026-12-14",
+   "loggedOn": "2026-12-14",
+   "visits": 1
+  },
   "linkedin / social / (no campaign)": {
    "firstSeen": "2026-08-19",
    "formIds": [],
    "inTracker": false,
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-11",
    "loggedOn": "2026-11-18",
-   "visits": 10
+   "visits": 11
   },
   "substack / email / (no campaign)": {
    "firstSeen": "2026-11-04",
