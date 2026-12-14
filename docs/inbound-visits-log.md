@@ -653,3 +653,7 @@
   - 2 #inbound-leads round-up ts 1797269956.017189: no demo/audit forms today (latest external form 10 Dec), 0 DQ, no team feedback, still open none.
   - 3: Monday, no weekly report.
   - 0 Events sync: 12 events, 935 rows, 353 contacts, 430 companies (unchanged; only syncedAt moved). Carry-forward rebuilt by re-fetching the contact/company IDs already in api/_events.json after the container reset. ICP fill: QIH Group 476368366797 still held for Arushi (ambiguous match), no HubSpot writes.
+
+### Mon 14 Dec 2026, 18:06 UTC hourly run
+- A/B/E: no new alerts, forms or messages (no replies on the EOD posts). C: no new deals. D: after 17:30 UK, skipped.
+- Leadfeeder: no new visits (still 7 today; 2060 total).
