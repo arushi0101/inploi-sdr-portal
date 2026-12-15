@@ -670,3 +670,8 @@
   - B: demo request, contact 941818061028 (Contact Us Form Website V2, 11:50 UTC), company JourneyHR 480616194272 (both new, created by the form). The HubSpot round-robin workflow assigned the contact to Matthew 32364701 (existing owner, not a round-robin entry here). No deals or meetings, so no AE conversation. Contact check: work domain; title on the form is Senior HR Assistant; Clay finds JourneyHR (London, ~22 staff, HR consultancy) but not the person. Claude in Slack's screening says disqualify (HR consultancy, no frontline hiring). Posted a gentle note to Matthew in the Breeze thread (C05CYATGALC ts 1797336437.635759): looks like a partner/vendor rather than a buyer, his call. No SDR Insights enrichment, no company owner set (same as the Social4You precedent). Not DQ'd in HubSpot unless Matthew confirms.
   - A: no alerts. C: nothing new. D: 56 meetings checked, nothing flagged. E: only the Breeze posts above.
   - Leadfeeder: +3 visits (JourneyHR demo-request visit; Rochdale BC via Bing to the Reports page, no alert; inploi staff).
+- 2026-12-15 13:06 UTC hourly run:
+  - A: Dealfront alert Rochdale Borough Council (199919277251, alert ts 1797336929.654499, visit 11:56 UTC via Bing, 1 page). Claude in Slack 3/10 (existing Collaboration council, Felix's account; 4th alert). No open deal or meeting on the record, so the AE rule wasn't applied. Posted "Checked" reply (ts 1797340016.878729). No HubSpot change.
+  - B: no new forms. JourneyHR 941818061028: no reply from Matthew yet.
+  - C: nothing new. D: 56 meetings checked, nothing flagged. E: no new inputs.
+  - Leadfeeder: +1 visit (Co-op, misattributed: Leadfeeder's company is an 11-person digital agency linked to coop.co.uk; homepage then the Retail page via Ecosia).
