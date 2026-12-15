@@ -698,3 +698,8 @@
 - D: 56 upcoming meetings checked, nothing to flag.
 - E: no new SDR inputs; JourneyHR disqualification (Arushi) already actioned at 16:2x.
 - F: Leadfeeder +1 visit (Center Parcs release-notes sign-up).
+- 2026-12-15 17:40 EOD (Tue):
+  - 1b UTMs: register 9 UTMs; new today: none; 9 not in the campaign tracker (tracker still only has 202610_paidad_example).
+  - 1 #inbound-visits post ts 1797356377.001999: 3 alerts, 2 companies (Rochdale 199919277251 3/10 x2, Heartcore 1/10 not in HubSpot), 0 ICP.
+  - 2 #inbound-leads round-up ts 1797356377.408099: 1 demo request (JourneyHR 941818061028, DQ'd as vendor by Arushi), 0 audits, 1 DQ, feedback = Arushi's JourneyHR DQ; still open = Melotto repeat 954766605513 (asked Evan to confirm DQ).
+  - 3: Tuesday, no weekly report.
