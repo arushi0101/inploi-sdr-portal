@@ -703,3 +703,4 @@
   - 1 #inbound-visits post ts 1797356377.001999: 3 alerts, 2 companies (Rochdale 199919277251 3/10 x2, Heartcore 1/10 not in HubSpot), 0 ICP.
   - 2 #inbound-leads round-up ts 1797356377.408099: 1 demo request (JourneyHR 941818061028, DQ'd as vendor by Arushi), 0 audits, 1 DQ, feedback = Arushi's JourneyHR DQ; still open = Melotto repeat 954766605513 (asked Evan to confirm DQ).
   - 3: Tuesday, no weekly report.
+  - 0 Events sync: 12 events, 935 rows, 353 contacts, 430 companies (unchanged; only syncedAt moved, nothing lost). ICP fill: QIH Group 476368366797 still held for Arushi (sheet reason describes "Quantum", likely mismatched), no HubSpot writes.
