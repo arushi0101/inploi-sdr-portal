@@ -690,3 +690,11 @@
 - E: no new inputs in #inbound-leads; no reply from Matthew yet on JourneyHR (941818061028).
 - F: Leadfeeder +3 visits (internal inploi release-notes email click; Cove Pubs via privacy page; what3words via jobs.wagamama.uk referral to privacy page, likely misattributed candidate traffic).
 - E (16:2x UTC): Arushi disqualified JourneyHR (contact 941818061028, company 480616194272) as a vendor. Lead Status NO_TWO-WAY-CONTACT → Not Qualified; company Account Status empty → Disqualified (no deals); note 561530109129; added to FORM_FLAGS and docs/disqualified-leads.md.
+
+### 15 Dec 2026 17:06 UTC hourly run
+- A: no new Dealfront alerts.
+- B: no new demo requests or audit unlocks. (Center Parcs contact 876247135472 signed up for release notes at 16:37 via LinkedIn; not a demo/audit form, existing owner 861474011 kept by Breeze; no action.)
+- C: no new deals needing hygiene.
+- D: 56 upcoming meetings checked, nothing to flag.
+- E: no new SDR inputs; JourneyHR disqualification (Arushi) already actioned at 16:2x.
+- F: Leadfeeder +1 visit (Center Parcs release-notes sign-up).
