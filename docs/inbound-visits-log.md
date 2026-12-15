@@ -689,3 +689,4 @@
 - D: 56 upcoming meetings checked, nothing to flag.
 - E: no new inputs in #inbound-leads; no reply from Matthew yet on JourneyHR (941818061028).
 - F: Leadfeeder +3 visits (internal inploi release-notes email click; Cove Pubs via privacy page; what3words via jobs.wagamama.uk referral to privacy page, likely misattributed candidate traffic).
+- E (16:2x UTC): Arushi disqualified JourneyHR (contact 941818061028, company 480616194272) as a vendor. Lead Status NO_TWO-WAY-CONTACT → Not Qualified; company Account Status empty → Disqualified (no deals); note 561530109129; added to FORM_FLAGS and docs/disqualified-leads.md.
