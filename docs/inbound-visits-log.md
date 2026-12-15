@@ -676,3 +676,8 @@
   - C: nothing new. D: 56 meetings checked, nothing flagged. E: no new inputs.
   - Leadfeeder: +1 visit (Co-op, misattributed: Leadfeeder's company is an 11-person digital agency linked to coop.co.uk; homepage then the Retail page via Ecosia).
 - 2026-12-15 14:06 UTC hourly run: no new forms, deals, Dealfront alerts or team inputs (no reply yet from Matthew on JourneyHR 941818061028). D: 56 meetings checked, nothing flagged. Leadfeeder: no new visits (still 23 for 14–15 Dec; latest Co-op 12:30Z); _visits.json unchanged.
+- 2026-12-15 15:06 UTC hourly run:
+  - A: second Rochdale Borough Council alert today (199919277251, alert ts 1797347002.822849, visit 14:52 UTC from a HubSpot marketing email click to /contact, no form submitted). Claude in Slack 3/10 (existing Collaboration council, Felix's account). No open deal or meeting, so the AE rule wasn't applied. Posted "Checked" reply (ts 1797347224.608089). No HubSpot change.
+  - C: new deal 555375531227 "Gather + Gather (Accessibe)" (Compass Group 388187789540, current client): customer upsell/expansion created by Jason (owner Jason), SDR Owner empty. Its only meeting is a CS meeting (owner 37987484), and there's no #grwth booking post; it's already flagged in #ae-hub as an expansion and in #pricing-requests (PR-34). Left alone (customer/expansion, same as Puregym US AI); added to the known-CDEAL list.
+  - B: no new forms (JourneyHR 941818061028: still no reply from Matthew). D: 56 meetings checked, nothing flagged. E: no new inputs. MTG: PureGym weekly catch-up (customer).
+  - Leadfeeder: +2 visits (Rochdale email click; Beach Equity, a 9-person PE firm, homepage).
