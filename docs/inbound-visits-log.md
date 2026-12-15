@@ -657,3 +657,8 @@
 ### Mon 14 Dec 2026, 18:06 UTC hourly run
 - A/B/E: no new alerts, forms or messages (no replies on the EOD posts). C: no new deals. D: after 17:30 UK, skipped.
 - Leadfeeder: no new visits (still 7 today; 2060 total).
+
+### Tue 15 Dec 2026, 07:06 UTC hourly run (covers 14 Dec 18:05 → 15 Dec 07:06; before 08:00 UK, no posts)
+- B: demo request from contact 954766605513 (converted 14 Dec 21:07 UTC), company Melotto Group 470067755228. Contact and company already owned by Evan (29569626); company Account Status already Disqualified (Arushi DQ'd it as a vendor on 18 Nov, earlier contact 929295765740). Claude in Slack's screening in the thread also says disqualify (repeat). Not routed, no HubSpot changes; held for Arushi/Evan to confirm DQ of the new contact, to mention in today's EOD round-up.
+- A/E: no Dealfront alerts, no SDR inputs. C: no new deals. D: before 09:00 UK, skipped.
+- Leadfeeder: +2 visits (Thomas Franks, contract caterer, privacy page; Dolce Ltd, school caterer, via savers.jobs = candidate traffic). No alerts.
