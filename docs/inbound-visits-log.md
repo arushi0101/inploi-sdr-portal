@@ -704,3 +704,7 @@
   - 2 #inbound-leads round-up ts 1797356377.408099: 1 demo request (JourneyHR 941818061028, DQ'd as vendor by Arushi), 0 audits, 1 DQ, feedback = Arushi's JourneyHR DQ; still open = Melotto repeat 954766605513 (asked Evan to confirm DQ).
   - 3: Tuesday, no weekly report.
   - 0 Events sync: 12 events, 935 rows, 353 contacts, 430 companies (unchanged; only syncedAt moved, nothing lost). ICP fill: QIH Group 476368366797 still held for Arushi (sheet reason describes "Quantum", likely mismatched), no HubSpot writes.
+
+### 15 Dec 2026 18:06 UTC hourly run
+- A/B/E: no new alerts, forms or messages (no replies on the EOD posts). C: no new deals. D: after 17:30 UK, skipped.
+- F: Leadfeeder +1 visit (The Barton Partnership, executive recruitment agency, Google organic → / → /contact, no form; no Dealfront alert, outside ICP).
