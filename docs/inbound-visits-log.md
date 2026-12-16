@@ -727,3 +727,7 @@
 - B: no new demo requests or audit unlocks. C: no new deals needing owner/SDR changes (only MTG: Haven CS regroup, customer, skipped). D: 53 meetings checked, no flags.
 - E: no new messages in #inbound-leads; no reply yet from Evan on specseo (thread 1797415771.062509) or Melotto (EOD thread 1797356377.408099).
 - F: Leadfeeder +2 visits (Somali Community Centre; Center Parcs, existing, no alert) → 2,090 visits / 1,312 companies.
+
+### 2026-12-16 13:06 UTC hourly run
+- A–E: nothing new (no alerts, forms, deal changes; D: 53 meetings checked, no flags). Still no reply from Evan on specseo or Melotto.
+- F: Leadfeeder +2 visits (university of oxford, internal inploi) → see api/_visits.json.
