@@ -717,3 +717,4 @@
 - F: Leadfeeder +1 visit (IET).
 - 08:06 UTC (Wed): A–E quiet (no new alerts, forms or messages). IET "Checked" reply still held until 09:00 UK. C: no new deals. D: before 09:00 UK, skipped. F: Leadfeeder no new visits (23 in the 15–16 Dec window; 2084 total).
 - 09:06 UTC (Wed): A: posted the held "Checked" reply on the IET alert (1/10, already in HubSpot) ts 1797412012.395329. B/C/E quiet (no new forms, deals or messages; Evan hasn't replied on Melotto yet). D: 56 meetings checked, no flags. F: Leadfeeder +1 visit (internal inploi release-notes view via LinkedIn).
+- 10:06 UTC (Wed): A–E quiet (no new alerts, forms, deals or messages). D: 55 meetings checked, no flags. F: Leadfeeder +2 visits (Pret A Manger homepage, direct, identified visitor; Zimperium homepage, direct). No Dealfront alerts for them yet.
