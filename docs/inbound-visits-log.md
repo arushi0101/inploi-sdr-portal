@@ -747,3 +747,9 @@
 ### 2026-12-16 17:06 UTC hourly run
 - A–E: nothing new (D: 53 meetings checked, no flags). Still no reply from Evan on specseo or Melotto.
 - F: Leadfeeder no new visits (window total 32, unchanged).
+
+### 2026-12-16 EOD (17:38 UTC)
+- 1 #inbound-visits post ts 1797442751.204739: 2 alerts (IET overnight from 15 Dec feed, Somali Community Centre), 2 companies, 0 ICP; both 1/10, checked in threads, nothing added to HubSpot.
+- 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged list). api/_utms.json + docs/utm-register.md refreshed.
+- 2 #inbound-leads round-up ts 1797442761.360069: 1 demo request (specseo 955957758181, likely vendor, held), 0 audits, 0 DQ, no team feedback; still open = specseo (asked Evan to confirm DQ) and Melotto repeat 954766605513 (asked Evan again).
+- No HubSpot writes today.
