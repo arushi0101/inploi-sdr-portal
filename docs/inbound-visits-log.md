@@ -721,3 +721,9 @@
 - 11:06 UTC (Wed):
   - B: demo request from contact 955957758181 (specseo.pl, converted 10:08 UTC), company 481497059527 (domain only, created by the form). HubSpot round-robin set contact owner Evan (29569626). Claude in Slack screening: Disqualify, same sender as MaxSEO 891926111481 (same phone, new name/domain), SEO agency vendor; specseo.pl doesn't resolve. Following the Social4You/JourneyHR precedent: posted a gentle heads-up to Evan in the Breeze thread (C05CYATGALC ts 1797419225.229019), no SDR Insights enrichment, no company owner, not disqualified in HubSpot (waiting for Evan). Added 955957758181 to FORM_FLAGS (spam, vendor) to match MaxSEO's portal flag.
   - A/C/E: no new alerts, deals or SDR inputs. D: 53 meetings checked, no flags (Potens catch-up is CS-owned). F: Leadfeeder +1 visit (internal inploi homepage).
+
+### 2026-12-16 12:06 UTC hourly run
+- A: Somali Community Centre Dealfront alert (ts 1797421761.317669), Claude in Slack 1/10 (micro charity, no hiring). Posted "Checked" reply (ts 1797422876.812049). Not added to HubSpot (Dealfront-created record already linked).
+- B: no new demo requests or audit unlocks. C: no new deals needing owner/SDR changes (only MTG: Haven CS regroup, customer, skipped). D: 53 meetings checked, no flags.
+- E: no new messages in #inbound-leads; no reply yet from Evan on specseo (thread 1797415771.062509) or Melotto (EOD thread 1797356377.408099).
+- F: Leadfeeder +2 visits (Somali Community Centre; Center Parcs, existing, no alert) → 2,090 visits / 1,312 companies.
