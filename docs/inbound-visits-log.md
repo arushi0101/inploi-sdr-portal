@@ -753,3 +753,4 @@
 - 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged list). api/_utms.json + docs/utm-register.md refreshed.
 - 2 #inbound-leads round-up ts 1797442761.360069: 1 demo request (specseo 955957758181, likely vendor, held), 0 audits, 0 DQ, no team feedback; still open = specseo (asked Evan to confirm DQ) and Melotto repeat 954766605513 (asked Evan again).
 - No HubSpot writes today.
+- 0 Events sync (16 Dec): sheet unchanged, 12 events, 935 rows, 353 contacts, 430 companies; 0 lost vs previous; api/_events.json syncedAt only. 1 ICP fill candidate (QIH Group 476368366797) still held for Arushi (sheet reason looks mismatched), 0 conflicts.
