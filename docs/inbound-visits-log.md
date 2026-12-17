@@ -762,3 +762,7 @@
 ### 2026-12-17 07:06 UTC hourly run (before 08:00 UK, no posts due)
 - A–C, E: nothing new overnight (cutoff 16 Dec 17:05 UTC); no replies from Evan on specseo 955957758181 or Melotto 954766605513. D skipped (before 09:00 UK).
 - F: Leadfeeder +3 overnight visits (Dreamscape Solutions, CMi2i via jobs.wagamama.uk candidate traffic, Volex); no Dealfront alerts.
+
+### 2026-12-17 08:06 UTC (hourly)
+- A–E: nothing new (no Dealfront alerts, no forms, no deal changes, no #inbound-leads inputs; no Evan reply yet on specseo / Melotto). Step D not run (before 09:00 UK).
+- F: Leadfeeder +1 visit (McGee 57333037, construction, privacy-policy page only, 07:52Z); no Dealfront alert. Synced.
