@@ -776,3 +776,8 @@
 - A–E: nothing new (no alerts, forms or #inbound-leads inputs; still no Evan reply on specseo / Melotto). MTG 562012214488 "inploi x Puregym US project" (Felix, completed) is existing customer work, already covered by deal 554096630996, so no action.
 - D: 53 meetings checked, no flags.
 - F: Leadfeeder +1 visit (Offa Group Holdings 131545689, candidate traffic via savers.jobs to /cookies); no Dealfront alert. Synced.
+
+### 2026-12-17 11:06 UTC (hourly)
+- E: Evan (16 Dec EOD round-up thread, 17 Dec) confirmed both SpecSEO and Melotto Group are disqualified; he'd already set both companies (481497059527, 470067755228) to Disqualified. We set contact 955957758181 Lead Status NO_TWO-WAY-CONTACT → Not Qualified (note 562081260781) and contact 954766605513 NEW → Not Qualified (note 561946340540), added 954766605513 to FORM_FLAGS (955957758181 already there), and added 2 rows to disqualified-leads.md. Melotto's held post is cancelled. Posted a short thank-you in the thread (1797505658.022269).
+- A–C: nothing new. D: 51 meetings checked, no flags.
+- F: Leadfeeder +1 visit (Tomorrow's Guides 58156682, care-sector directory/job-board publisher, Bing organic, 3 pages incl. job distribution + integrations, 10:20Z); no Dealfront alert. Synced.

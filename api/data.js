@@ -1581,6 +1581,7 @@ const FORM_FLAGS = {
   '918182865100': { spam: true, note: 'Personal email with a typo domain' },
   '891926111481': { spam: true, note: 'SEO agency (vendor)' },
   '955957758181': { spam: true, note: 'SEO agency (vendor); same sender as MaxSEO 891926111481 under a new domain (specseo.pl)' },
+  '954766605513': { spam: true, note: 'Vendor: repeat demo request from Melotto Group (470067755228), disqualified 18 Nov; confirmed by Evan 17 Dec' },
   '913655542972': { spam: true, note: 'Odd email address' },
   '912736187622': { spam: true, note: 'Personal email with a typo domain' },
   '898512666832': { spam: true, note: 'Blacklisted spam address (checked by SDR); disqualified' },
