@@ -1333,7 +1333,9 @@ function fixRows(D) {
   const apMeetType = r => { const t = sugMeetType(r); return /^(Demo Meeting|Partnership Meeting|QBR|Check in|Deal Progression|Discovery Call):/.test(t) ? ch('meetings', r[0], 'hs_activity_type', 'Meeting → Meeting type', t.split(':')[0]) : null; };
   const apCallOutcome = a => { const l = sugCallOutcome(a).split(':')[0].replace(/ \(.*\)$/, ''); const id = labelId(l); return id ? ch('calls', a[7], 'hs_call_disposition', 'Call → Call outcome', id, l) : null; };
   const apCallType = a => ch('calls', a[7], 'hs_activity_type', 'Call → Call type', sugCallType(a).split(':')[0]);
-  const meet = (gap, r, sug, ap) => add(gap, 'm' + r[0], [full[r[8]] || r[8] || sname(r[3])], r[1], HS_REC + '0-47/' + r[0], r[2], r[4], sug, ap);
+  // meetings have no record page of their own in HubSpot (the 0-47 link says "record no longer exists"), so open the meeting's company, where it sits on the timeline
+  const meetLink = r => HS_REC + (r[2] ? '0-2/' + r[2] : '0-47/' + r[0]);
+  const meet = (gap, r, sug, ap) => add(gap, 'm' + r[0], [full[r[8]] || r[8] || sname(r[3])], r[1], meetLink(r), r[2], r[4], sug, ap);
   const company = (gap, id, sug, ap) => { const acts = coActs[id] || []; add(gap, 'c' + id, [...new Set(acts.map(a => sname(a[1])))], coName(id), HS_REC + '0-2/' + id, id, (acts[0] || [])[0], sug, ap); };
   const act = (gap, a, sug, ap) => { const c = conNames(a); add(gap, 'a' + a[7], [sname(a[1])], (a[2] === 'c' ? 'Call' : 'Email') + (c ? ' with ' + c : '') + (a[2] !== 'c' && a[6] ? ': ' + a[6] : ''), HS_REC + (a[2] === 'c' ? '0-48/' : '0-49/') + a[7], a[4][0], a[0], sug, ap); };
   D.MEET.filter(r => !r[6]).forEach(r => meet('New meeting with no meeting type', r, sugMeetType(r), apMeetType(r)));

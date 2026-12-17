@@ -88,7 +88,7 @@ function drillCons(D,title,ids,C,note){if(!window.SDRDrill)return;names(D);
       return [[HS+'0-1/'+id,c[0]],c[1],co?[co,D.CO[co]?D.CO[co][0]:'Company '+co]:null,C.isNewCon(id)?'Net new':'Follow-up',Object.keys(by).join(', '),acts.length];}),note);}
 function drillMeet(D,title,rows,note){if(!window.SDRDrill)return;names(D);
   window.SDRDrill.table(title,sub(D),[{h:'Meeting',t:'link'},{h:'Company',t:'co'},{h:'SDR',t:'text'},{h:'Logged',t:'date',time:true},{h:'Meeting date',t:'date',time:true},{h:'Meeting type',t:'text'},{h:'Outcome',t:'text'},{h:'Owner',t:'text'}],
-    rows.map(function(r){return [[HS+'0-47/'+r[0],r[1]],r[2]?[r[2],D.CO[r[2]]?D.CO[r[2]][0]:'Company '+r[2]]:null,D.SDRS[r[3]].short,r[4],r[5],r[6]||'– missing',r[7]||'– missing',r[8]];}),note);}
+    rows.map(function(r){return [[HS+(r[2]?'0-2/'+r[2]:'0-47/'+r[0]),r[1]],r[2]?[r[2],D.CO[r[2]]?D.CO[r[2]][0]:'Company '+r[2]]:null,D.SDRS[r[3]].short,r[4],r[5],r[6]||'– missing',r[7]||'– missing',r[8]];}),note);}
 function drillSlk(D,title,rows,note){if(!window.SDRDrill)return;names(D);
   window.SDRDrill.table(title,sub(D),[{h:'Posted in #grwth',t:'link'},{h:'Company',t:'co'},{h:'Posted by',t:'text'},{h:'Posted',t:'date',time:true},{h:'What doesn’t match',t:'text'}],
     rows.map(function(r){return [[r[5],r[2]],r[3]?[r[3],r[6]||r[2]]:null,r[1],r[0],r[4]];}),note);}
@@ -225,7 +225,7 @@ function gapList(D){var C=crunch(D,SI(D)),now=Date.now(),sdr=function(i){return 
 function fixRows(D){var L=gapList(D),rows=[];
   L.G.forEach(function(g){var info=FIX_INFO[g[0]]||['',''];g[1].forEach(function(x){var rec,co,when;
     if(g[2]==='slk'){rec=[x[3]?HS+'0-2/'+x[3]:x[5],(x[6]||x[2])+': '+x[4]];co=x[3];when=x[0];}
-    else if(g[2]==='meet'){rec=[HS+'0-47/'+x[0],x[1]];co=x[2];when=x[4];}
+    else if(g[2]==='meet'){rec=[HS+(x[2]?'0-2/'+x[2]:'0-47/'+x[0]),x[1]];co=x[2];when=x[4];}
     else if(g[2]==='co'){rec=[HS+'0-2/'+x,D.CO[x]?D.CO[x][0]:'Company '+x];co=x;when=((L.C.cos[x]||[])[0]||[])[0];}
     else{var con=x[5].map(function(id){return D.CON[id]?D.CON[id][0]:'';}).filter(Boolean).join(', ');rec=[HS+(x[2]==='c'?'0-48/':'0-49/')+x[7],(x[2]==='c'?'Call':'Email')+(con?' with '+con:'')+(x[2]!=='c'&&x[6]?': '+x[6]:'')];co=x[4][0];when=x[0];}
     g[5](x).forEach(function(w){rows.push({who:w,gap:g[0],rec:rec,co:co,when:when,where:info[0],why:info[1],how:g[3]});});});});
