@@ -781,3 +781,8 @@
 - E: Evan (16 Dec EOD round-up thread, 17 Dec) confirmed both SpecSEO and Melotto Group are disqualified; he'd already set both companies (481497059527, 470067755228) to Disqualified. We set contact 955957758181 Lead Status NO_TWO-WAY-CONTACT → Not Qualified (note 562081260781) and contact 954766605513 NEW → Not Qualified (note 561946340540), added 954766605513 to FORM_FLAGS (955957758181 already there), and added 2 rows to disqualified-leads.md. Melotto's held post is cancelled. Posted a short thank-you in the thread (1797505658.022269).
 - A–C: nothing new. D: 51 meetings checked, no flags.
 - F: Leadfeeder +1 visit (Tomorrow's Guides 58156682, care-sector directory/job-board publisher, Bing organic, 3 pages incl. job distribution + integrations, 10:20Z); no Dealfront alert. Synced.
+
+### 2026-12-17 12:06 UTC (hourly)
+- A–E: nothing new. No reply after our 11:06 thank-you in the 16 Dec EOD thread. MTG lines were customer or CS meetings (NG Bailey weekly sync, wagamama, and a CS-owned rescheduled meeting), so no deal action.
+- D: 52 meetings checked, no flags.
+- F: Leadfeeder +3 visits, none with a Dealfront alert: Ag Consultancy & Apps 54345631 (SAP consultancy, blog via Google), CHI Technology 56365389 (IT services, via careers.puregym.com), and internal inploi 57006343. Synced.
