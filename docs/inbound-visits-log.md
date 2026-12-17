@@ -816,3 +816,6 @@
 - 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged). Campaign tracker unchanged since 18 Nov (reused list).
 - 2 #inbound-leads round-up ts 1797529201.363279: 0 demo requests, 0 audits; 2 DQ today (SpecSEO 481497059527 / 955957758181, Melotto 470067755228 / 954766605513, both confirmed by Evan); feedback = Evan's DQ confirmation; nothing still open.
 - No HubSpot writes in this EOD run.
+
+### 2026-12-17 18:06 UTC hourly run
+- A–C, E: nothing new; no replies under today's EOD posts. D skipped (after 17:30 UK). F: Leadfeeder unchanged (23 visits in window).
