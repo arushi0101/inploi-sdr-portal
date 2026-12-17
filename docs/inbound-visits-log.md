@@ -809,3 +809,10 @@
 
 ### 2026-12-17 17:06 UTC hourly run
 - A/B/C/E: nothing new. D: 52 upcoming meetings checked, nothing flagged. F: Leadfeeder unchanged (23 visits in window).
+
+### 2026-12-17 EOD (17:38 UTC)
+- 0 Events sync (17 Dec): sheet unchanged since 7 Dec (reused 16 Dec export), HubSpot refetched with previously matched IDs: 12 events, 935 rows, 353 contacts, 430 companies; 0 lost; api/_events.json syncedAt only. QIH Group 476368366797 ICP fill still held for Arushi, 0 conflicts.
+- 1 #inbound-visits post ts 1797529179.484749: quiet day, 0 alerts, 0 ICP.
+- 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged). Campaign tracker unchanged since 18 Nov (reused list).
+- 2 #inbound-leads round-up ts 1797529201.363279: 0 demo requests, 0 audits; 2 DQ today (SpecSEO 481497059527 / 955957758181, Melotto 470067755228 / 954766605513, both confirmed by Evan); feedback = Evan's DQ confirmation; nothing still open.
+- No HubSpot writes in this EOD run.
