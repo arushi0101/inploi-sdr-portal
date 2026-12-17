@@ -794,3 +794,9 @@
 ### 2026-12-17 14:06 UTC (hourly)
 - A–E: nothing new. D: 52 meetings checked, no flags.
 - F: Leadfeeder +2 visits, both internal inploi (57006343, /whats-new). Synced.
+
+### 2026-12-17 15:06 UTC hourly run
+- A/B/C/E: nothing new (no Dealfront alerts, no new form submissions, no deal changes, no new #inbound-leads messages).
+- D: 52 upcoming meetings checked, nothing flagged.
+- F: Leadfeeder +3 visits (Evans Randall Holdings, Newark Academy (US school), Stribe (small gym)), none with a Dealfront alert; totals 2,107 visits / 1,324 companies.
+- Data fixes sheet: rewrote 145 meeting Record links (col H) to open the meeting's company (0-2) instead of the dead 0-47 meeting link; 9 rows for meetings deleted in HubSpot left as they are (rows 164, 170, 185, 232, 269, 270, 278, 286, 313).
