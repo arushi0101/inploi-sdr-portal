@@ -800,3 +800,9 @@
 - D: 52 upcoming meetings checked, nothing flagged.
 - F: Leadfeeder +3 visits (Evans Randall Holdings, Newark Academy (US school), Stribe (small gym)), none with a Dealfront alert; totals 2,107 visits / 1,324 companies.
 - Data fixes sheet: rewrote 145 meeting Record links (col H) to open the meeting's company (0-2) instead of the dead 0-47 meeting link; 9 rows for meetings deleted in HubSpot left as they are (rows 164, 170, 185, 232, 269, 270, 278, 286, 313).
+
+### 2026-12-17 16:06 UTC hourly run
+- A/B/C/E: nothing new. MTG lines were AS Watson / Fountain integration (customer integration call, owner 38636883), not prospect meetings: no action.
+- D: 52 upcoming meetings checked, nothing flagged.
+- F: Leadfeeder unchanged (23 visits in window); no sync needed.
+- Joseph data-fixes comment: DM sent (D0BLHHL11U6 p1797520051843529) and cell note added on Data fixes!H106 (comment threads can't be replied to via API tools).
