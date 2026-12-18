@@ -819,3 +819,11 @@
 
 ### 2026-12-17 18:06 UTC hourly run
 - A–C, E: nothing new; no replies under today's EOD posts. D skipped (after 17:30 UK). F: Leadfeeder unchanged (23 visits in window).
+
+### 2026-12-18 07:06 UTC hourly run
+- Before 08:00 UK: no team posts; step D skipped.
+- A: no new Dealfront alerts in #inbound-visits.
+- B: 1 new demo request. Contact 957330554049 at Devaza (company 482046158021, devaza.id) came in 03:43 UTC. The HubSpot workflow round-robin already set James (29569627) as owner. Company: Indonesia, 3 staff, e-commerce software, so it looks like a possible vendor/agency. HELD for the 09:06 run: contact check, context and polite post in #inbound-leads (no round-robin needed, the existing owner is kept).
+- C: no deal changes.
+- E: no new messages or replies in #inbound-leads or under the 17 Dec round-up.
+- F: Leadfeeder 17–18 Dec: 13 visits, 1 added (Reformed Baptist Network, not ICP). The rolling window now starts 2026-08-20: 2,084 visits, 1,312 companies.
