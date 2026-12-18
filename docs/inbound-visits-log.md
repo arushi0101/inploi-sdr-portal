@@ -847,3 +847,8 @@
 ### 2026-12-18 11:06 UTC hourly run
 - A–C: no new Dealfront alerts, forms or deals. D: 50 upcoming meetings checked, nothing flagged, no DMs. E: no new messages; still no replies on the Devaza (James) or loch-lomond.org (Nikita) posts.
 - F: Leadfeeder 17–18 Dec: 14 visits; 1 added (an inploi staff visit, internal). Totals: 2,085 visits, 1,312 companies.
+
+### 2026-12-18 12:06 UTC hourly run
+- E: Matt (matt@inploi.com) posted top-level in #inbound-leads at 11:37 UTC, tagging Emerson: "these guys are on leave I think - please can you reallocate if so". This refers to James (Devaza 957330554049) and Nikita (loch-lomond.org 957406201038) on this morning's two posts. It's addressed to Emerson and reallocation is his call, so no owner changes from this task (never overwrite owners) and no reply. Will follow Emerson's answer in later runs; included in today's EOD feedback.
+- A–C: no new Dealfront alerts, forms or deals. D: 50 meetings checked, nothing flagged, no DMs.
+- F: Leadfeeder 17–18 Dec: 14 visits, unchanged; _visits.json unchanged.
