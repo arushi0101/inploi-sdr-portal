@@ -876,3 +876,11 @@
 - B: no new form submissions. C: nothing to change. D: 50 meetings checked, nothing flagged.
 - E: no new inputs in #inbound-leads (Devaza and loch-lomond threads have no replies; leave thread unchanged at 5 replies).
 - F: Leadfeeder 17–18 Dec: 17 visits, 0 added, unchanged (2,088 visits).
+
+### 2026-12-18 EOD (17:38 UTC, Fri)
+- 0 Events sync: sheet unchanged since 7 Dec (reused the export), HubSpot refetched with previously matched IDs: 12 events, 935 rows, 353 contacts, 430 companies; 0 lost; api/_events.json syncedAt only. QIH Group 476368366797 ICP fill still HELD for Arushi; 0 conflicts.
+- 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged). Campaign tracker unchanged since 18 Nov (reused list).
+- 1 #inbound-visits post ts 1797615586.553479: 1 alert (DWP 3/10, checked), 1 company, 0 ICP.
+- 2 HubSpot: filled empty Company owner + SDR Owner on Devaza 482046158021 (29569627 / James Crawford) and loch-lomond.org 481832755387 (29569628 / Nikita Rohwer), matching contact owners (max-qa precedent); company notes 562650709212 and 562740989155 (cover SDRs noted). Contacts already linked.
+- 2 #inbound-leads round-up ts 1797615632.377729: 2 demo requests (Devaza → Evan covering James; loch-lomond.org → Matthew covering Nikita; both likely vendor/spam awaiting DQ), 0 audits, 0 DQ today, feedback = leave cover (Matt/Matthew/Evan); still open = both, inside SLA (Mon 12:00).
+- 3 Weekly report (14–18 Dec): 3a no round-robin needed (Devaza/loch-lomond now owned; Center Parcs 6459649757 existing customer with open deal; SpecSEO/JourneyHR/Melotto DQ'd; demo-sink test internal). Posted ts 1797615649.899309 with the demo-sink test row removed and header counts corrected (3 submissions, 3 companies). Summary reply ts 1797615660.834209: 3 DQs (JourneyHR, SpecSEO, Melotto), feedback (Arushi 15 Dec, Evan 17 Dec, leave cover 18 Dec), new UTM ig / social (14 Dec).
