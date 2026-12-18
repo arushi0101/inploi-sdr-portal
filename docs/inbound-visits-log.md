@@ -833,3 +833,9 @@
 - B: posted the held Devaza demo request (contact 957330554049, company 482046158021) in #inbound-leads, ts 1797581226.040559, tagging James (existing owner 29569627 from the HubSpot workflow round-robin, logged as "existing owner"; no round-robin used). Contact check: Clay found neither the person nor the company; the .id site has no readable content; 3-staff e-commerce software; Czech IP with a UK mobile, so it looks like a likely vendor/agency. Context: no previous contact in HubSpot. SDR Insights not filled (likely vendor); asked James to reply "DQ" if it's not a fit. SLA Monday 12:00.
 - A: no new Dealfront alerts. C: no new deals. E: no new inputs.
 - F: Leadfeeder 17–18 Dec: 13 visits, nothing new since 07:06; _visits.json unchanged.
+
+### 2026-12-18 09:06 UTC hourly run
+- B: new demo request, contact 957406201038 (loch-lomond.org, company 481832755387), 08:15 UTC. The HubSpot workflow round-robin had already set Nikita (29569628) as owner, logged as "existing owner". Contact check: Clay found neither the person nor the domain; the site shows an error page; it's a shared "flight concierge" mailbox with no company name; US phone and Chicago IP, so it looks like spam. Context: no previous contact. SDR Insights not filled. Posted in #inbound-leads (ts 1797584826.543339) asking Nikita to sense-check and reply "DQ" if it's not a fit; SLA Monday 12:00.
+- Devaza post (1797581226.040559): no reply from James yet.
+- A: no Dealfront alerts. C: no new deals. D: 51 upcoming meetings checked, nothing flagged, no DMs. E: no new inputs.
+- F: Leadfeeder 17–18 Dec: 13 visits, identical to 07:06; _visits.json unchanged.
