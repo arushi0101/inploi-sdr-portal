@@ -827,3 +827,9 @@
 - C: no deal changes.
 - E: no new messages or replies in #inbound-leads or under the 17 Dec round-up.
 - F: Leadfeeder 17–18 Dec: 13 visits, 1 added (Reformed Baptist Network, not ICP). The rolling window now starts 2026-08-20: 2,084 visits, 1,312 companies.
+
+### 2026-12-18 08:06 UTC hourly run
+- Posting window open (08:00 UK, 20 Nov precedent). Step D skipped (starts 09:00 UK).
+- B: posted the held Devaza demo request (contact 957330554049, company 482046158021) in #inbound-leads, ts 1797581226.040559, tagging James (existing owner 29569627 from the HubSpot workflow round-robin, logged as "existing owner"; no round-robin used). Contact check: Clay found neither the person nor the company; the .id site has no readable content; 3-staff e-commerce software; Czech IP with a UK mobile, so it looks like a likely vendor/agency. Context: no previous contact in HubSpot. SDR Insights not filled (likely vendor); asked James to reply "DQ" if it's not a fit. SLA Monday 12:00.
+- A: no new Dealfront alerts. C: no new deals. E: no new inputs.
+- F: Leadfeeder 17–18 Dec: 13 visits, nothing new since 07:06; _visits.json unchanged.
