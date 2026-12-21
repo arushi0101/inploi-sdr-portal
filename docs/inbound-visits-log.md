@@ -906,3 +906,4 @@
 - 2: 0 forms converted today (UK), so no HubSpot writes and no company notes. Livetree (960405916912 / 482569351385): Evan has set contact and company owner to 29569626 and logged a touch at 10:02 UTC; company sdr_owner still "Matthew Meehan" (not overwritten; asked Evan in the round-up). Devaza 957330554049 and loch-lomond 957406201038 touched 18 Dec; no DQ yet.
 - 2 #inbound-leads round-up ts 1797874780.271229: 0 new form leads, 0 DQ, feedback = Evan taking Livetree + Arushi's owner ask, UTMs unchanged, still open = none outside SLA.
 - 3 skipped (Monday).
+- 2026-12-21 18:06 UTC hourly run: A/B/C/E: nothing new; no replies under today's EOD posts. D skipped (after 17:30 UK). F: 1 visit added (Home-Start Crawley, small charity, not ICP).
