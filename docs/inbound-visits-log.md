@@ -898,3 +898,11 @@
 - 2026-12-21 15:06 UTC hourly run: A/B/C/E: nothing new. D: 50 meetings checked, no nudges (Felix's GreaterJobs integration meeting at 14:00 is a partner meeting, skipped). F: 4 visits added (Aspiga x2, E C Harris, AS Watson via Google organic to homepage). All low intent and no Dealfront alert, so no routing.
 - 2026-12-21 16:06 UTC hourly run: quiet (no new alerts, forms, deal fixes or team inputs). D: 51 meetings checked, no nudges (new Center Parcs meeting on 11 Jan is CS-owned 38079469, skipped). F: no new visits.
 - 2026-12-21 17:06 UTC hourly run: quiet (no new alerts, forms, deal fixes, nudges or team inputs; 51 meetings checked). F: no new visits (9 today, all synced).
+
+### 2026-12-21 EOD (17:38 UTC, Mon)
+- 0 Events sync: sheet unchanged since 7 Dec (reused the export). HubSpot refetched with previously matched IDs: 12 events, 935 rows, 353 contacts, 430 companies; 0 lost. api/_events.json syncedAt only. QIH Group 476368366797 ICP fill still HELD for Arushi; 0 conflicts.
+- 1b UTMs: 9 tracked, none new today; 9 not in tracker (unchanged). Campaign tracker unchanged since 18 Nov (reused list).
+- 1 #inbound-visits post ts 1797874763.903499: 1 alert (Rochdale BC 3/10, checked), 1 company, 0 ICP. No 6/10+ companies to route.
+- 2: 0 forms converted today (UK), so no HubSpot writes and no company notes. Livetree (960405916912 / 482569351385): Evan has set contact and company owner to 29569626 and logged a touch at 10:02 UTC; company sdr_owner still "Matthew Meehan" (not overwritten; asked Evan in the round-up). Devaza 957330554049 and loch-lomond 957406201038 touched 18 Dec; no DQ yet.
+- 2 #inbound-leads round-up ts 1797874780.271229: 0 new form leads, 0 DQ, feedback = Evan taking Livetree + Arushi's owner ask, UTMs unchanged, still open = none outside SLA.
+- 3 skipped (Monday).
