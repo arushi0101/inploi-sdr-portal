@@ -918,3 +918,11 @@
 - 2026-12-22 15:06 UTC hourly run (Tue): A/B/C/E: nothing new (MTG 563286969539 PureGym weekly catch-up, CS: skipped). D: 50 upcoming meetings checked, no nudges. F: 1 visit added (Residential Sprinklers Ltd, 6 staff, not ICP).
 - 2026-12-22 16:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 50 upcoming meetings checked, no nudges. F: 1 visit added (Epinova repeat homepage visit; not ICP).
 - 2026-12-22 17:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 50 upcoming meetings checked, no nudges. F: no new visits.
+
+### 2026-12-22 EOD (17:38 UTC, Tue)
+- 0 Events sync: sheet unchanged since 7 Dec (reused the export). HubSpot refetched with previously matched IDs: 12 events, 935 rows, 353 contacts, 430 companies; 0 lost. api/_events.json syncedAt only. QIH Group 476368366797 ICP fill still HELD for Arushi; 0 conflicts.
+- 1b UTMs: FAILED. inploi-sdr-portal.vercel.app returns "Payment required / DEPLOYMENT_DISABLED" (Vercel project live=false; last deployment 21 Dec ~17:26 UTC). Retried once. 0 forms converted today per HubSpot, so no new UTMs expected; register not regenerated. DM'd Arushi (D0BJZPFT5LJ ts 1797961198.726079). Rerun once the portal is back.
+- 1 #inbound-visits post ts 1797961198.014979: quiet day, 0 alerts, 0 companies, 0 ICP.
+- 2: 0 forms converted today (UK), so no HubSpot writes and no company notes. Devaza, loch-lomond and Livetree unchanged; Livetree company sdr_owner still "Matthew Meehan" (asked Evan again, not overwritten).
+- 2 #inbound-leads round-up ts 1797961198.360089: 0 new form leads, 0 DQ, 0 team inputs, UTMs not refreshed (portal offline), still open = none outside SLA.
+- 3 skipped (Tuesday).
