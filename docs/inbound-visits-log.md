@@ -911,3 +911,4 @@
 - 2026-12-22 08:06 UTC hourly run (Tue, before 09:00 UK): A/B/C/E: nothing new. D skipped (before 09:00 UK). F: 1 visit added (Indeed, US homepage visit; job board/partner, not ICP).
 - 2026-12-22 09:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 upcoming meetings checked, no companies needing a nudge. F: no new visits since 08:06.
 - 2026-12-22 10:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 upcoming meetings checked, no companies needing a nudge. F: 1 visit added (University of Northampton, landed on a not-found DFS careers-hub page; no Dealfront alert, not ICP).
+- 2026-12-22 11:06 UTC hourly run (Tue): A/B/C/E: nothing new (MTG 563177707759 Gong PureGym feedback, Felix: skipped). D: 50 upcoming meetings checked, no nudges. F: 1 visit added (Portwest, candidate traffic via superdrug.jobs to /cookies; not ICP).
