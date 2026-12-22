@@ -908,3 +908,4 @@
 - 3 skipped (Monday).
 - 2026-12-21 18:06 UTC hourly run: A/B/C/E: nothing new; no replies under today's EOD posts. D skipped (after 17:30 UK). F: 1 visit added (Home-Start Crawley, small charity, not ICP).
 - 2026-12-22 07:06 UTC hourly run (Tue, before 09:00 UK): A/B/C/E: nothing new since yesterday's 18:06 run; no replies under the 21 Dec EOD posts. D skipped (before 09:00 UK). F: 1 visit added (STL Power & Process Controls, small supplier, not ICP).
+- 2026-12-22 08:06 UTC hourly run (Tue, before 09:00 UK): A/B/C/E: nothing new. D skipped (before 09:00 UK). F: 1 visit added (Indeed, US homepage visit; job board/partner, not ICP).
