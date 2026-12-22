@@ -926,3 +926,4 @@
 - 2: 0 forms converted today (UK), so no HubSpot writes and no company notes. Devaza, loch-lomond and Livetree unchanged; Livetree company sdr_owner still "Matthew Meehan" (asked Evan again, not overwritten).
 - 2 #inbound-leads round-up ts 1797961198.360089: 0 new form leads, 0 DQ, 0 team inputs, UTMs not refreshed (portal offline), still open = none outside SLA.
 - 3 skipped (Tuesday).
+- 2026-12-22 18:06 UTC hourly run (Tue): A/B/C/E: nothing new; no replies under today's EOD posts. D skipped (after 17:30 UK). F: 3 visits added: Aspiga 56115479 (small fashion retailer, privacy page), Leadfeeder company 54888167 (via yfmep.com referral, home + vision) and 56814713 (candidate traffic via careers.oxfordhealth.nhs.uk to /cookies); the last two had no free company profile, so they're stored by ID only. None ICP, no Dealfront alerts.
