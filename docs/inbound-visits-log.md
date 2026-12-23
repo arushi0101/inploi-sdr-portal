@@ -945,3 +945,4 @@
 - Step 1b UTM register: portal back up (200), so the step ran: 9 UTMs, newToday none, 9 not in the tracker (unchanged). Committed api/_utms.json and docs/utm-register.md.
 - Step 2 #inbound-leads: 0 form leads, 0 DQs, 0 team inputs today. Posted the structured round-up (ts 1798047624.912099). Still open: Devaza, loch-lomond; Livetree 482569351385 is now account_status Disqualified, sdr_owner still "Matthew Meehan" (reminded Evan).
 - Step 3: not Friday, skipped. No HubSpot changes.
+- 2026-12-23 18:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: skipped (after 17:30 UK). F: no new visits (Leadfeeder total 15).
