@@ -6,7 +6,7 @@ listed in inploi_GTM_Campaign_Tracker (Campaigns tab). Anything marked NO should
 
 | Source / medium / campaign | First seen | Last seen | Form leads | Visits | In tracker |
 |---|---|---|---|---|---|
-| linkedin / social / (no campaign) | 2026-08-19 | 2026-12-16 | 0 | 19 | NO |
+| linkedin / social / (no campaign) | 2026-08-19 | 2026-12-23 | 0 | 19 | NO |
 | hs email / email / (no campaign) | 2026-10-27 | 2026-12-15 | 0 | 4 | NO |
 | ig / social / (no campaign) | 2026-12-14 | 2026-12-14 | 0 | 1 | NO |
 | chatgpt.com / ai-assistant / (no campaign) | 2026-11-29 | 2026-11-30 | 0 | 3 | NO |

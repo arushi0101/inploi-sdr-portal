@@ -938,3 +938,10 @@
 - 2026-12-23 15:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 50 upcoming meetings checked, no nudges. F: no new visits (Leadfeeder total 15). Portal back up (HTTP 200 on api/data); the UTM register will run at EOD.
 - 2026-12-23 16:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 50 upcoming meetings checked, no nudges. F: no new visits (Leadfeeder total 15). Portal up (200).
 - 2026-12-23 17:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 50 upcoming meetings checked, no nudges. F: no new visits (Leadfeeder total 15). Portal up (200).
+
+### 2026-12-23 EOD (17:38 UTC, Wed)
+- Step 0 events sync: the sheet hasn't changed since 7 Dec, so I reused the cached export. 12 events, 935 rows, 0 lost contacts/companies; only syncedAt changed in api/_events.json. A first pass parsed the previous rows wrongly (empty ID lists, 28 companies unmatched); I discarded it and reran with the correct lists. ICP fill: only QIH Group 476368366797 (still held for Arushi), 0 conflicts.
+- Step 1 #inbound-visits: no Dealfront alerts today, so no routing was needed. Posted the quiet-day round-up (ts 1798047624.623809).
+- Step 1b UTM register: portal back up (200), so the step ran: 9 UTMs, newToday none, 9 not in the tracker (unchanged). Committed api/_utms.json and docs/utm-register.md.
+- Step 2 #inbound-leads: 0 form leads, 0 DQs, 0 team inputs today. Posted the structured round-up (ts 1798047624.912099). Still open: Devaza, loch-lomond; Livetree 482569351385 is now account_status Disqualified, sdr_owner still "Matthew Meehan" (reminded Evan).
+- Step 3: not Friday, skipped. No HubSpot changes.
