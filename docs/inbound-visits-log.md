@@ -965,3 +965,4 @@
 - Step 2 #inbound-leads round-up posted (ts 1798134018.711109): 0 form leads, 0 DQs, 0 team inputs; Still open: Devaza, loch-lomond, Livetree SDR Owner reminder (Evan).
 - Step 3 skipped (Thursday). No HubSpot changes.
 - 2026-12-24 18:06 UTC hourly run (Thu): A/B/C/E: nothing new. D: skipped (after 17:30 UK). F: no new visits (total 4).
+- 2026-12-25 07:06 UTC hourly run (Fri): A/B/C/E: nothing new. D: skipped (before 09:00 UK). F: +1 visit (58125412, no profile, stored by ID; privacy page, smartphone, 24 Dec 22:20 UTC).
