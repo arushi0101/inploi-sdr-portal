@@ -984,3 +984,4 @@
 - Step 2 #inbound-leads round-up posted (ts 1798220387.873219): 0 form leads, 0 DQs, 0 team inputs; Still open: Devaza, loch-lomond, Livetree SDR Owner reminder (Evan).
 - Step 3 weekly report (21-25 Dec) posted in #inbound-leads (ts 1798220393.108909): 0 submissions; 3a round-robin had nothing to assign. Summary reply posted (ts 1798220403.429829): 0 DQs, 0 feedback, no new UTMs.
 - No HubSpot changes.
+- 2026-12-25 18:06 UTC hourly run (Fri): A/B/C/E: nothing new. D: skipped (after 17:30 UK). F: no new visits (total 3).
