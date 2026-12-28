@@ -1003,3 +1003,4 @@
 - Step 1 #inbound-visits round-up posted (ts 1798479689.125959): 0 alerts today; noted the weekend Hamberley 8424766959 check.
 - Step 2 #inbound-leads round-up posted (ts 1798479689.401829): 0 form leads, 0 DQs, 0 team inputs; Still open: Devaza, loch-lomond, Livetree SDR Owner reminder (Evan).
 - No HubSpot changes.
+- 2026-12-28 18:06 UTC hourly run (Mon): A/B/C/E: nothing new. D: skipped (after 17:30). F: no new visits (total 3).
