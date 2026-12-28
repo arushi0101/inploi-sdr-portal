@@ -996,3 +996,10 @@
 - 2026-12-28 15:06 UTC hourly run (Mon): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 3).
 - 2026-12-28 16:06 UTC hourly run (Mon): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 3).
 - 2026-12-28 17:06 UTC hourly run (Mon): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 3).
+
+### 2026-12-28 EOD (17:38 UTC, Mon)
+- Step 0 events sync: sheet unchanged since 7 Dec; 12 events, 935 rows, 0 lost matches, 0 row diffs; only syncedAt changed. The first fetch dropped 105 contacts and 28 companies because the already-matched IDs weren't passed to fetch.py as extras; re-run with them and the result matched 25 Dec. ICP fill still held for Arushi: QIH Group 476368366797 (fit NO). No conflicts.
+- Step 1b UTM register: 9 UTMs, newToday none; 9 not in tracker (unchanged).
+- Step 1 #inbound-visits round-up posted (ts 1798479689.125959): 0 alerts today; noted the weekend Hamberley 8424766959 check.
+- Step 2 #inbound-leads round-up posted (ts 1798479689.401829): 0 form leads, 0 DQs, 0 team inputs; Still open: Devaza, loch-lomond, Livetree SDR Owner reminder (Evan).
+- No HubSpot changes.
