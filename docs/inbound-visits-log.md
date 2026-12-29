@@ -1011,3 +1011,4 @@
 - 2026-12-29 11:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 2).
 - 2026-12-29 12:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 2).
 - 2026-12-29 13:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +1 visit, CBS - Complete Business Solutions (NW) 251813636 (new; 1 homepage view on mobile, Rochdale, low intent; small local firm, not ICP; looked up free via get_companies_by_ids, 0 credits). 1,865 visits, 1,172 companies.
+- 2026-12-29 14:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +1 visit, Bessa LTD. 183376866 (new; 3-person firm, 1 view of /cookies via referral from the GAIL's jobs site, i.e. candidate traffic; not ICP; free lookup, 0 credits).
