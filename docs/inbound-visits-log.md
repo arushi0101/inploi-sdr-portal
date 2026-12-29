@@ -1015,3 +1015,10 @@
 - 2026-12-29 15:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 4).
 - 2026-12-29 16:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 4).
 - 2026-12-29 17:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +2 visits, both new companies, both 1-page candidate/footer traffic, not ICP: Kingren Groundworks 57146759 (9-person groundworks firm, /cookies via PureGym careers site) and MATCHDESIGNS 230790876 (1-person design studio, privacy page on mobile). Free lookup, 0 credits. 1,868 visits.
+
+### 2026-12-29 EOD (17:38 UTC, Tue)
+- Step 0 events sync: sheet and UTM tracker unchanged on Drive (modified 7 Dec / 18 Nov), cached copies reused. Fetch with the saved extra IDs: 363 event contacts, 353 email contacts, 514 companies. 12 events, 935 rows; vs yesterday: lostCo 0, lostCt 0, rowdiffs 0. Only syncedAt changed. ICP fill: QIH Group 476368366797 still held for Arushi; no conflicts.
+- Step 1: no visit alerts today (0 / 0 / 0). Nothing to route. Posted round-up in #inbound-visits (ts 1798565976.533319).
+- Step 1b UTM register: 9 UTMs, newToday none, same 9 not in tracker.
+- Step 2: no form leads today (latest external form 2026-12-20). Posted structured round-up in #inbound-leads (ts 1798565976.856689); still open: Devaza 957330554049, loch-lomond 957406201038, Livetree 482569351385 SDR Owner reminder for Evan.
+- No HubSpot changes. Step 3 n/a (Tuesday).
