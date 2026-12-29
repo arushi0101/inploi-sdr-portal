@@ -1004,3 +1004,4 @@
 - Step 2 #inbound-leads round-up posted (ts 1798479689.401829): 0 form leads, 0 DQs, 0 team inputs; Still open: Devaza, loch-lomond, Livetree SDR Owner reminder (Evan).
 - No HubSpot changes.
 - 2026-12-28 18:06 UTC hourly run (Mon): A/B/C/E: nothing new. D: skipped (after 17:30). F: no new visits (total 3).
+- 2026-12-29 07:06 UTC hourly run (Tue): A/B/C/E: nothing new overnight. D: skipped (before 09:00). F: +1 visit, Epinova AS 97321865 (Norwegian IT consultancy, 23 pages incl. Attrax-replacement and insight articles; not ICP, no Dealfront alert). Window rolled to 2026-08-31: 1,863 visits, 1,171 companies.
