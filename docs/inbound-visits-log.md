@@ -1014,3 +1014,4 @@
 - 2026-12-29 14:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +1 visit, Bessa LTD. 183376866 (new; 3-person firm, 1 view of /cookies via referral from the GAIL's jobs site, i.e. candidate traffic; not ICP; free lookup, 0 credits).
 - 2026-12-29 15:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 4).
 - 2026-12-29 16:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 4).
+- 2026-12-29 17:06 UTC hourly run (Tue): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +2 visits, both new companies, both 1-page candidate/footer traffic, not ICP: Kingren Groundworks 57146759 (9-person groundworks firm, /cookies via PureGym careers site) and MATCHDESIGNS 230790876 (1-person design studio, privacy page on mobile). Free lookup, 0 credits. 1,868 visits.
