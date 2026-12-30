@@ -1040,3 +1040,4 @@
 - 1 #inbound-visits round-up posted (ts 1798652382.045329): Visits 2, Company visits 2, Fit our ICP 0. Not ICP: Progress Care Solutions 54842811 (2/10) and Heartcore 56915077 (1/10). No 6/10+ companies to route.
 - 1b UTM register: 9 UTMs, none new today. The same 9 are still not in the tracker.
 - 2 #inbound-leads round-up posted (ts 1798652382.374099): 0 new form leads. The two repeat submissions from leads disqualified earlier (949608031436 Social4You, 898512666832 Field Sales) were noted as needing no action. 0 disqualified today and 0 team inputs. Still open: Devaza, loch-lomond.org, and the Livetree SDR Owner field (for Evan). No HubSpot changes.
+- 2026-12-30 18:06 UTC hourly run (Wed): A/B/C/E: nothing new (no replies to the EOD posts). D: skipped (after 17:30 UK). F: no new visits (total 11).
