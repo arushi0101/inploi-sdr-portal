@@ -1028,3 +1028,4 @@
 - 2026-12-30 09:06 UTC hourly run (Wed): A: posted the held 'checked' replies (not in HubSpot by domain or name, so AE rule n/a): Progress Care Solutions 54842811, 2/10 (reply ts 1798621626.074589); Heartcore 56915077, 1/10 (reply ts 1798621626.402799). Neither added to HubSpot. B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 9).
 - 2026-12-30 10:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 9).
 - 2026-12-30 11:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: +1 visit, TM Forum 99008752 (new; telecoms industry association, 1 view of /cookies via Savers jobs site, i.e. candidate traffic; not ICP; free lookup, 0 credits).
+- 2026-12-30 12:06 UTC hourly run (Wed): A/B/C/E: nothing new. D: 51 meetings checked, nothing to nudge. F: no new visits (total 10).
