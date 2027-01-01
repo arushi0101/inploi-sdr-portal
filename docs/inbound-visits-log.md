@@ -1070,3 +1070,11 @@
 - 2027-01-01 15:06 UTC hourly run (Fri, New Year's Day): A/B/C/E: nothing new; still no reply from Evan on qualiti-pro.com. D: 56 meetings checked, nothing to nudge. F: no new visits (total 4).
 - 2027-01-01 16:06 UTC hourly run (Fri, New Year's Day): A/B/C/E: nothing new; still no reply from Evan on qualiti-pro.com. D: 56 meetings checked, nothing to nudge. F: no new visits (total 4).
 - 2027-01-01 17:06 UTC hourly run (Fri, New Year's Day): A/B/C/E: nothing new; still no reply from Evan on qualiti-pro.com. D: 56 meetings checked, nothing to nudge. F: no new visits (total 4).
+
+### 2027-01-01 EOD (17:38 UTC, Fri, New Year's Day)
+- 0 Events sync: sheet (modified 7 Dec) and tracker (18 Nov) unchanged, cached copies reused. 363 event contacts, 353 email contacts, 514 companies; 12 events, 935 rows; lostCo 0, lostCt 0, rowdiffs 0. icp_updates holds only QIH Group 476368366797 (fit NO), still held for Arushi. api/_events.json syncedAt only.
+- 1 #inbound-visits round-up ts 1798825187.146099: quiet day, 0 / 0 / 0. (Leadfeeder today: Oracy Education 206507319, not ICP, no Dealfront alert.)
+- 1b UTM register: 9 UTMs, none new today; same 9 not in tracker (chatgpt.com last seen updated to 31 Dec, thyssenkrupp visit).
+- 2 #inbound-leads round-up ts 1798825187.425319: 0 form leads, 0 DQ, 0 team inputs; still open: qualiti-pro.com (Evan DQ), Devaza, loch-lomond, Livetree SDR Owner.
+- 3 Weekly report (28 Dec to 1 Jan): 3a nothing to round-robin (Social4You 949608031436 and Field Sales 898512666832 are FORM_FLAGS/disqualified; qualiti-pro.com 967153919212 held with no company owner per the vendor-pending precedent). Posted report ts 1798825187.741409 (1 message) and "This week in summary" reply ts 1798825195.712109 (0 DQ, 0 team inputs, 0 new UTMs, 9 not in tracker).
+- No HubSpot changes.
