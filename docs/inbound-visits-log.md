@@ -1078,3 +1078,4 @@
 - 2 #inbound-leads round-up ts 1798825187.425319: 0 form leads, 0 DQ, 0 team inputs; still open: qualiti-pro.com (Evan DQ), Devaza, loch-lomond, Livetree SDR Owner.
 - 3 Weekly report (28 Dec to 1 Jan): 3a nothing to round-robin (Social4You 949608031436 and Field Sales 898512666832 are FORM_FLAGS/disqualified; qualiti-pro.com 967153919212 held with no company owner per the vendor-pending precedent). Posted report ts 1798825187.741409 (1 message) and "This week in summary" reply ts 1798825195.712109 (0 DQ, 0 team inputs, 0 new UTMs, 9 not in tracker).
 - No HubSpot changes.
+- 2027-01-01 18:06 UTC hourly run (Fri, New Year's Day): A/B/C/E: nothing new; still no reply from Evan on qualiti-pro.com. D: skipped (after 17:30 UK). F: no new visits (total 4).
